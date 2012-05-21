@@ -4,12 +4,13 @@ ajile
 __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables namespace creation and on-demand script loading in browser-based JavaScript environments.
 
 + [README](https://github.com/iskitz/ajile/blob/master/README.md)
-+ [Get Ajile](http://ajile.net/download/)
-+ [Using Ajile](https://github.com/iskitz/ajile/wiki/Using-Ajile)
-+ [Project Site](http://ajile.net/)
-+ [Code Examples](http://ajile.net/examples/Examples.htm)
-+ [Google Maps Demo](http://ajile.net/tests/google/v3.htm)
-
++ [Download](http://ajile.net/download/)
++ [Start Using](https://github.com/iskitz/ajile/wiki/Using-Ajile)
++ [Learn More](http://ajile.net/)
++ __Play with Demos__
+	+ [API Examples](http://ajile.net/examples/Examples.htm)
+	+ [Loading Google Maps v2](http://ajile.net/tests/google/v2.htm)
+	+ [Loading Google Maps v3](http://ajile.net/tests/google/v3.htm)
 
 ## Release History
 
@@ -183,17 +184,20 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 	+ __Improved:__ General cleanup (dead code removal, etc.).
 
 + 2005.09.30: [__Ajile 0.3.6b__](http://prdownloads.sourceforge.net/ajile/Ajile.0.3.6b.zip?download)
+	+ Ajile 0.3.6b is the first release of __Ajile__, previously known as __JSPackaging__. This release introduces a stable and more reliable approach to dynamic JavaScript importing and loading.
 	+ __New:__ Renamed __JSPackaging__ to __Ajile__, a play on the word agile, meaning fast, light and nimble.
 	+ __New:__ Now automatically identifies and loads a HTML page's JavaScript file[s].
-	+ Version 0.3.6b is the first release of __Ajile__, previously known as __JSPackaging__. This release introduces a stable and more reliable approach to dynamic JavaScript importing and loading.
 
 + 2004.05.05: [__JSPackaging 2.1__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.1.zip?download)
 
 + 2004.02.08: [__JSPackaging 2.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.0.zip?download)
-	+ This release is filled with improvements and new functionality. Attention to ease of use was a key focus in this release.
+	+ Ease of use was a key focus in this release filled with improvements and new functionality.
 
 + 2003.11.19: [__JSPackaging 1.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
-  + [Michael Lee (iskitz)](https://github.com/iskitz) created __JSPackaging__, a client-side JavaScript module that provided APIs for:
-     + Defining JavaScript namespaces using dot-notation (i.e. my.namespace).
-     + HTML DOM Insertion of local (file://) JavaScript files.
-     + HTML DOM Insertion of remote (http[s]://) JavaScript files without same-origin restrictions.
+	+ [Michael Lee (iskitz)](https://github.com/iskitz) created the __JSPackaging__ client-side JavaScript module to eliminate the name and scope collisions that can occur when including multiple external JavaScript files within a HTML document. JSPackaging provides an API for:
+		+ Defining namespaces that can be used for encapsulating data and functionality.
+		+ Defining script dependencies.
+		+ Simplified external script loading via:
+			+ HTML DOM Insertion of local JavaScript files.
+			+ HTML DOM Insertion of remote JavaScript files without same-origin restrictions.
+
