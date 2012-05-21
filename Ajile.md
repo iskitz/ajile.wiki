@@ -12,6 +12,23 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension
 ## Release History
 
 + 2007.12.30: [**Ajile 1.2.1**](http://prdownloads.sourceforge.net/ajile/Ajile.1.2.1.zip?download)
+	+ __New:__ iCab 3.0.3+, OmniWeb 5.6+, Opera 5+, and SeaMonkey 1.0+ support.
+	+ __New:__ Firebug, YUI, & Mochikit log level (info, warn, error) support.
+	+ __New:__ SyntaxHighlighter JScript Brush with on-demand loading.
+	+ __New:__ Ajile's re-initialization is now auto-detected and handled.
+	+ __New:__ Ajile's version preserved even when removed from file name.
+	+ __New:__ Global undefined for pre-JavaScript 1.3 browsers.
+	+ __Improved:__ Fixed script double-loading bug seen in IE browsers.
+	+ __Improved:__ Fixed log output corruption bug.
+	+ __Improved:__ IE detection using JScript conditional compilation.
+	+ __Improved:__ Ajile's runtime instance is now a light object literal.
+	+ __Improved:__ Ajile's runtime source is now DOM invisible.
+	+ __Improved:__ Faster & more efficient directive fail-safes.
+	+ __Improved:__ More robust Import & Include listener notification.
+	+ __Improved:__ More robust & efficient Ajile.ShowLog().
+	+ __Improved:__ Performance boost via fail-fasts, variable caching, & less strings.
+	+ __Improved:__ Updated Examples page content, layout & keyboard navigation.
+
 + 2007.12.25: [**Ajile 1.1.5**](http://prdownloads.sourceforge.net/ajile/Ajile.1.1.5.zip?download)
 + 2007.10.05: [**Ajile 0.9.9.2**](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.2.zip?download)
 + 2007.09.28: [**Ajile 0.9.9.1**](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.1.zip?download)
