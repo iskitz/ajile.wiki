@@ -3,6 +3,7 @@ ajile
 
 __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables namespace creation and on-demand script loading in browser-based JavaScript environments.
 
++ [README](https://github.com/iskitz/ajile/blob/master/README.md)
 + [Get Ajile](http://ajile.net/download/)
 + [Using Ajile](https://github.com/iskitz/ajile/wiki/Using-Ajile)
 + [Project Site](http://ajile.net/)
