@@ -9,8 +9,8 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 + [Learn More](http://ajile.net/)
 + __Play with Demos__
 	+ [API Examples](http://ajile.net/examples/Examples.htm)
-	+ [Loading Google Maps v2](http://ajile.net/tests/google/v2.htm)
-	+ [Loading Google Maps v3](http://ajile.net/tests/google/v3.htm)
+	+ [Load Google Maps v2](http://ajile.net/tests/google/v2.htm)
+	+ [Load Google Maps v3](http://ajile.net/tests/google/v3.htm)
 
 ## Release History
 
