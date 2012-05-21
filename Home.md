@@ -1,67 +1,199 @@
+
 ajile
 =====
 
 __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension
 
-  + [Get Ajile](http://ajile.net/download/)
-  + [Using Ajile](https://github.com/iskitz/ajile/wiki/Using-Ajile)
-  + [Project Site](http://ajile.net/)
-  + [Code Examples](http://ajile.net/examples/Examples.htm)
-  + [Google Maps Demo](http://ajile.net/tests/google/v3.htm)
++ [Get Ajile](http://ajile.net/download/)
++ [Using Ajile](https://github.com/iskitz/ajile/wiki/Using-Ajile)
++ [Project Site](http://ajile.net/)
++ [Code Examples](http://ajile.net/examples/Examples.htm)
++ [Google Maps Demo](http://ajile.net/tests/google/v3.htm)
+
 
 ## Release History
 
-+ 2007.12.30: [**Ajile 1.2.1**](http://prdownloads.sourceforge.net/ajile/Ajile.1.2.1.zip?download)
++ 2007.12.30: [__Ajile 1.2.1__](http://prdownloads.sourceforge.net/ajile/Ajile.1.2.1.zip?download)
 	+ __New:__ iCab 3.0.3+, OmniWeb 5.6+, Opera 5+, and SeaMonkey 1.0+ support.
 	+ __New:__ Firebug, YUI, & Mochikit log level (info, warn, error) support.
 	+ __New:__ SyntaxHighlighter JScript Brush with on-demand loading.
 	+ __New:__ Ajile's re-initialization is now auto-detected and handled.
 	+ __New:__ Ajile's version preserved even when removed from file name.
-	+ __New:__ Global undefined for pre-JavaScript 1.3 browsers.
+	+ __New:__ Global `undefined` for pre-JavaScript 1.3 browsers.
 	+ __Improved:__ Fixed script double-loading bug seen in IE browsers.
 	+ __Improved:__ Fixed log output corruption bug.
 	+ __Improved:__ IE detection using JScript conditional compilation.
 	+ __Improved:__ Ajile's runtime instance is now a light object literal.
 	+ __Improved:__ Ajile's runtime source is now DOM invisible.
 	+ __Improved:__ Faster & more efficient directive fail-safes.
-	+ __Improved:__ More robust Import & Include listener notification.
-	+ __Improved:__ More robust & efficient Ajile.ShowLog().
+	+ __Improved:__ More robust `Import` & `Include` listener notification.
+	+ __Improved:__ More robust & efficient `Ajile.ShowLog()`.
 	+ __Improved:__ Performance boost via fail-fasts, variable caching, & less strings.
 	+ __Improved:__ Updated Examples page content, layout & keyboard navigation.
 
-+ 2007.12.25: [**Ajile 1.1.5**](http://prdownloads.sourceforge.net/ajile/Ajile.1.1.5.zip?download)
-+ 2007.10.05: [**Ajile 0.9.9.2**](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.2.zip?download)
-+ 2007.09.28: [**Ajile 0.9.9.1**](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.1.zip?download)
-+ 2007.09.16: [**Ajile 0.9.9**](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.zip?download)
-+ 2007.09.04: [**Ajile 0.9.8**](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.8.zip?download)
-+ 2007.07.30: [**Ajile 0.9.5**](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.5.zip?download)
-+ 2007.07.24: [**Ajile 0.9**](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.zip?download)
-+ 2007.03.11: [**Ajile 0.7.9**](http://prdownloads.sourceforge.net/ajile/Ajile.0.7.9.zip?download)
-+ 2006.12.29: [**Ajile 0.7.8**](http://prdownloads.sourceforge.net/ajile/Ajile.0.7.8.zip?download)
-+ 2006.12.16: [**Ajile 0.7.5**](http://prdownloads.sourceforge.net/ajile/Ajile.0.7.5.zip?download)
-+ 2006.09.28: [**Ajile 0.7**](http://prdownloads.sourceforge.net/ajile/Ajile.0.7.zip?download)
-+ 2006.09.11: [**Ajile 0.6.5**](http://prdownloads.sourceforge.net/ajile/Ajile.0.6.5.zip?download)
-+ 2006.08.02: [**Ajile 0.6.2**](http://prdownloads.sourceforge.net/ajile/Ajile.0.6.2.zip?download)
++ 2007.12.25: [__Ajile 1.1.5__](http://prdownloads.sourceforge.net/ajile/Ajile.1.1.5.zip?download)
 
-+ 2006.07.11: [**Ajile 0.5.5**](http://prdownloads.sourceforge.net/ajile/Ajile.0.5.5.zip?download)
-  + **New:** Configure Ajile's operation at load and/or run-time via url-parameters (i.e. ?debugon) and/or API calls (i.e. Ajile.EnableDebug) respectively.
++ 2007.10.05: [__Ajile 0.9.9.2__](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.2.zip?download)
+	+ __Improved:__ IE support via refactored `Ajile.Unload()`.
+	+ __Improved:__ Fixed logging typo caused by Ajile 0.9.9's refactoring.
+	+ __Improved:__ Safari support via `Namespace` in SyntaxHighlighter.
 
-+ 2006.06.08: [**Ajile 0.5**](http://prdownloads.sourceforge.net/ajile/Ajile.0.5.zip?download)
-  + **New:** HTML DOM Insertion of inline JavaScript.
++ 2007.09.28: [__Ajile 0.9.9.1__](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.1.zip?download)
+	+ __Improved:__ Fixed MVC bug observed when "." is in a page's query string.
+	+ __Improved:__ Fixed minor regression caused by Ajile 0.9.9's refactoring.
+	+ __Improved:__ Code cleanup on Examples page.
+	+ __Improved:__ Fixed errors in Directives & Options API documentation.
 
-+ 2006.01.22: [**Ajile 0.4**](http://prdownloads.sourceforge.net/ajile/Ajile.0.4.zip?download)
-+ 2005.11.01: [**Ajile 0.3.7**](http://prdownloads.sourceforge.net/ajile/Ajile.0.3.7.zip?download)
++ 2007.09.16: [__Ajile 0.9.9__](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.zip?download)
+	+ __Improved:__ Faster `Import` via code refactoring.
+	+ __Improved:__ Fixed bug with versioned Imports and Includes.
+	+ __Improved:__ Fixed bug with wildcard Includes.
+	+ __Improved:__ Code cleanup and refactoring for improved performance.
+	+ __Improved:__ Fixed debug log/Firebug compatibility issue.
+	+ __Improved:__ Fixed Directives API documentation typos
 
-+ 2005.09.30: [**Ajile 0.3.6b**](http://prdownloads.sourceforge.net/ajile/Ajile.0.3.6b.zip?download)
-  + **New:** Renamed JSPackaging to **Ajile**, a play on the word agile, meaning fast, light and nimble.
-  + **New:** Automatically identifies and loads a HTML page's JavaScript file[s].
++ 2007.09.04: [__Ajile 0.9.8__](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.8.zip?download)
+	+ __New:__ Now supports Mozilla 0.9.1+ browsers.
+	+ __New:__ Cloaking now supported in IE 5.01+.
+	+ __New:__ Now uses YUI Compressor for code compression (~25K).
+	+ __New:__ Examples page now use SyntaxHighlighter 1.5.1 for code highlighting.
+	+ __Improved:__ `Ajile.Unload()` now unloads empty `com.iskitz.ajile` namespace.
+	+ __Improved:__ `Ajile.Unload()` now unloads all legacy directives.
+	+ __Improved:__ Updated `Ajile.Unload()` description in API docs.
+	+ __Improved:__ Naming conflict warning provides more alternatives.
+	+ __Improved:__ Code cleanup and refactoring for better cross-browser support.
+	+ __Improved:__ Examples page clean-up and `LoadExample` correction.
+	+ __Improved:__ Restored Examples page support for Blazer 3.0 on Treo 600.
+	+ __Improved:__ Fixed month error in debug log's date-time stamp.
 
-+ 2004.05.05: [**JSPackaging 2.1**](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.1.zip?download)
-+ 2004.02.08: [**JSPackaging 2.0**](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.0.zip?download)
++ 2007.07.30: [__Ajile 0.9.5__](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.5.zip?download)
+	+ __New:__ `Include` directive for importing without short-name access.
+	+ __New:__ Now supports Camino 1.0+ browsers.
+	+ __Improved:__ Cloaking now degrades gracefully for older browsers.
+	+ __Improved:__ Cleaner log output with shorter timestamp & better grouping.
+	+ __Improved:__ Added protection for improper instantiation of custom data types.
+	+ __Improved:__ Better support for older browsers.
+	+ __Improved:__ General code cleanup.
 
-+ 2003.11.19: [**JSPackaging 1.0**](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
-  + [Michael Lee (iskitz)](https://github.com/iskitz) created **JSPackaging**, a client-side JavaScript module that provided APIs for:
++ 2007.07.24: [__Ajile 0.9__](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.zip?download)
+	+ __New:__ Supports all Firefox, IE 4.01+, and Netscape 6.0.1+ browsers.
+	+ __New:__ `Ajile.Unload([ns|module])` for namespace & module unloading.
+	+ __New:__ Now uses jsUnit as testing framework.
+	+ __New:__ Debug log integration with Firebug, MochiKit, & YUI loggers.
+	+ __Improved:__ Full API backwards compatibility to __JSPackaging 1.0__ using `legacy` option.
+	+ __Improved:__ Stronger defense against external `Object.prototype` changes.
+	+ __Improved:__ Simplified examples & updated Examples page with unobtrusive scripting.
+	+ __Improved:__ Compressed using custom_rhino.jar.
+	+ __Improved:__ Discontinued packer use; broke working code & incompatible with IE 4 & 5
+
++ 2007.03.11: [__Ajile 0.7.9__](http://prdownloads.sourceforge.net/ajile/Ajile.0.7.9.zip?download)
+	+ __New:__ `legacy` load-time option to control backwards compatibility.
+	+ __New:__ `Ajile.EnableLegacy()` to control backwards compatibility.
+	+ __New:__ Legacy support is disabled by default.
+	+ __New:__ Added documentation for all load-time options.
+	+ __Improved:__ `Ajile.EnableOverride()` now works as intended.
+	+ __Improved:__ Added packed version to download; used Dean Edward's Packer.
+	+ __Improved:__ Removed documentation for deprecated features.
+
++ 2006.12.29: [__Ajile 0.7.8__](http://prdownloads.sourceforge.net/ajile/Ajile.0.7.8.zip?download)
+	+ __New:__ Safari supported added.
+	+ __Improved:__ `Import` handling of circular references.
+
++ 2006.12.16: [__Ajile 0.7.5__](http://prdownloads.sourceforge.net/ajile/Ajile.0.7.5.zip?download)
+	+ __New:__ Active defense against external Object.prototype changes.
+	+ __Improved:__ Treo 600 Blazer 3.0 browser support restored.
+	+ __Improved:__ `Import` behavior stabilized for supported browsers.
+	+ __Improved:__ `Import` more reliable for slow connections.
+	+ __Improved:__ `Import("some.namespace.*")` leakage stopped.
+	+ __Improved:__ More accurate `Import` & `Load` event logging.
+	+ __Improved:__ General code cleanup & other minor fixes.
+
++ 2006.09.28: [__Ajile 0.7__](http://prdownloads.sourceforge.net/ajile/Ajile.0.7.zip?download)
+	+ __New:__ `refresh` load-time option to manipulate script caching.
+	+ __New:__ `Ajile.EnableRefresh()` to manipulate script caching.
+	+ __Improved:__ More efficient & reliable `Import` for supported browsers.
+	+ __Improved:__ More compatible cloaking for varied `Import` scenarios.
+	+ __Improved:__ More accurate and informative debug logging.
+	+ __Improved:__ Logging of `Import` listener notifications.
+	+ __Improved:__ Logging of `Namespace` load-time options.
+	+ __Improved:__ Removed status bar message.
+	+ __Improved:__ General code cleanup and other minor fixes.
+
++ 2006.09.11: [__Ajile 0.6.5__](http://prdownloads.sourceforge.net/ajile/Ajile.0.6.5.zip?download)
+	+ __New:__ `mvcshare` load-time option to manipulate shared auto-loader.
+	+ __New:__ Simultaneous per-page & shared auto-loader use by default.
+	+ __Improved:__ MVC: Reintroduced Ajile 0.5.5's shared auto-loader.
+	+ __Improved:__ MVC: Fixed dot-delimited per-page auto-loader loading.
+	+ __Improved:__ Import listeners only notify after dependency validation.
+	+ __Improved:__ General code cleanup and other minor fixes.
+
++ 2006.08.02: [__Ajile 0.6.2__](http://prdownloads.sourceforge.net/ajile/Ajile.0.6.2.zip?download)
+	+ __New:__ Versioned Imports.
+	+ __New:__ Configurable name conflict handling.
+	+ __New:__ Configurable runtime source code cloaking.
+	+ __New:__ Load-time option setting (set options in Ajile's src tag).
+	+ __New:__ `Import` event notification.
+	+ __New:__ Version detection from filename.
+	+ __Improved:__ MVC support with per-page auto-loaders that replace version 0.5.5's shared auto-loader.
+	+ __Improved:__ Support wildcard imports for single file namespaces.
+	+ __Improved:__ Programmatic option setting.
+	+ __Improved:__ Greater packaging flexibility (not just '.' or '/')
+	+ __Improved:__ More informative debug log output.
+	+ __Improved:__ Faster `Import` path resolution.
+
++ 2006.07.11: [__Ajile 0.5.5__](http://prdownloads.sourceforge.net/ajile/Ajile.0.5.5.zip?download)
+	+ __Improved:__ Restored browser support for Blazer 3.0 on Treo 600.
+	+ __Improved:__ Fixed wild-card imports: `Import("com.mydomain.*");`
+	+ __Improved:__ More user-friendly debug log viewing via `Ajile.ShowLog()`.
+	+ __Improved:__ Better runtime source code cloaking.
+	+ __Improved:__ Modified Load to circumvent MSIE 6 DOM incompatibility.
+	+ __Improved:__ Removed enhanced `window.alert()` due to MSIE 6 DOM conflicts.
+
++ 2006.06.08: [__Ajile 0.5__](http://prdownloads.sourceforge.net/ajile/Ajile.0.5.zip?download)
+	+ __New:__ Now supports Opera 7.54+.
+	+ __New:__ Automatic runtime source code cloaking.
+	+ __New:__ Simplified use via shared auto-loader (index.js).
+		+ Simplifies use by making the `com.iskitz.ajile.<version>.js` script file the only one that needs to be specified in the web page. All other script/module dependencies can be defined within the file without modifying the web page, great for MVC implementations!.
+	+ __New:__ Debug log viewing via `Ajile.ShowLog()` function.
+	+ __New:__ Memory management via `Ajile.Unload()` function.
+	+ __New:__ HTML DOM Insertion of inline JavaScript.
+	+ __Improved:__ Faster importing with no `window.onload` dependency.
+	+ __Improved:__ Debug logging via enhanced `window.alert()` function.
+	+ __Improved:__ Renamed `Ajile.DOT_NAMESPACE` property to `Ajile.USE_NAME`.
+	+ __Improved:__ Renamed `Ajile.DIR_NAMESPACE` property to `Ajile.USE_PATH`.
+	+ __Improved:__ Backwards compatibility for renamed properties.
+
++ 2006.01.22: [__Ajile 0.4__](http://prdownloads.sourceforge.net/ajile/Ajile.0.4.zip?download)
+	+ __New:__ `ImportAs` directive:
+		+ `ImportAs ("MyAlias", "com.yoursite.SpecialType");`
+		+ Increases the developer's ability to control imported types or objects and is an excellent means for handling type ambiguities.
+	+ __New:__ Ambiguity example showcasing `ImportAs`.
+	+ __Improved:__ Renamed `Package` directive to `Namespace`.
+	+ __Improved:__ Renamed `PackageException` to `NamespaceException`.
+	+ __Improved:__ Backwards compatibility for `Package` and `PackageException`.
+	+ __Improved:__ Better auto-detection of script path and packaging style.
+	+ __Improved:__ Better resource cleanup when unloaded.
+
++ 2005.11.01: [__Ajile 0.3.7__](http://prdownloads.sourceforge.net/ajile/Ajile.0.3.7.zip?download)
+	+ __Improved:__ Namespace changed to `com.iskitz.ajile`.
+	+ __Improved:__ Fixed bug with automatic path detection for imports.
+	+ __Improved:__ Single module for DOM 2 EventTarget emulation.
+	+ __Improved:__ Compressed Ajile and DOM 2 EventTarget modules.
+		+ Ajile and the DOM 2 EventTarget modules are now 50% smaller. The reduced footprint results in significantly faster load times when used in the Internet environment.
+	+ __Improved:__ General cleanup (dead code removal, etc.).
+
++ 2005.09.30: [__Ajile 0.3.6b__](http://prdownloads.sourceforge.net/ajile/Ajile.0.3.6b.zip?download)
+	+ __New:__ Renamed __JSPackaging__ to __Ajile__, a play on the word agile, meaning fast, light and nimble.
+	+ __New:__ Now automatically identifies and loads a HTML page's JavaScript file[s].
+	+ Version 0.3.6b is the first release of __Ajile__, previously known as __JSPackaging__. This release introduces a stable and more reliable approach to dynamic JavaScript importing and loading.
+
++ 2004.05.05: [__JSPackaging 2.1__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.1.zip?download)
+
++ 2004.02.08: [__JSPackaging 2.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.0.zip?download)
+	+ This release is filled with improvements and new functionality. Attention to ease of use was a key focus in this release.
+
++ 2003.11.19: [__JSPackaging 1.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
+  + [Michael Lee (iskitz)](https://github.com/iskitz) created __JSPackaging__, a client-side JavaScript module that provided APIs for:
      + Defining JavaScript namespaces using dot-notation (i.e. my.namespace).
      + HTML DOM Insertion of local (file://) JavaScript files.
      + HTML DOM Insertion of remote (http[s]://) JavaScript files without same-origin restrictions.
-
