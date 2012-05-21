@@ -3,6 +3,8 @@ ajile
 
 __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension
 
+  + [Get Ajile](http://ajile.net/download/)
+  + [Use Ajile](https://github.com/iskitz/ajile/wiki/Using-Ajile)
   + [Project Site](http://ajile.net/)
   + [Code Examples](http://ajile.net/examples/Examples.htm)
   + [Google Maps Demo](http://ajile.net/tests/google/v3.htm)
