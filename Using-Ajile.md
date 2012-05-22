@@ -1,15 +1,14 @@
-
 ## Setup
 
-Ajile can be used with both inline scripts and external scripts, but is most effective when using external scripts.
+Ajile can be used with inline and external scripts.
 
-+ To begin using Ajile, first include it within a web page as follows:
++ To get started, include Ajile within a web page as shown:
 
 	`<script type="text/javascript" src="path/to/com.iskitz.ajile.js"></script>`
 
-+ Next, create an external script file with the same name as the web page (i.e. `MyPage.js` if the web page is named `MyPage.htm`); doing this triggers Ajile's MVC support. Ajile will now automatically load this external script whenever the web page is loaded.
++ Next, create an external script file with the same name as the web page (i.e. `MyPage.js` for `MyPage.htm`). Ajile will now automatically load the external script whenever the web page is loaded.
 
-+ When Ajile is used without external scripts its MVC support should be explicitly disabled by changing its script tag in the web page as follows:
++ To disable Ajile's automatic script loading include Ajile within your web page with the `mvcoff` and `mvcshareoff` load-time options as shown:
 
 	`<script type="text/javascript" src="path/to/com.iskitz.ajile.js?mvcoff,mvcshareoff"></script>`
 
@@ -18,7 +17,7 @@ Ajile can be used with both inline scripts and external scripts, but is most eff
 
 Ajile provides the `Load` directive for loading arbitrary scripts. The following example demonstrates its use:
 
-	Load ("http://ajile.iskitz.com/examples/scripts/LoadExample.js";);
+	Load ("http://ajile.iskitz.com/examples/scripts/LoadExample.js");
 
 In the above example the `LoadExample.js` script is dynamically loaded into the current web page. The `Load` directive provides a way for a script (inline or external) to programmatically load any JavaScript file or code fragment. It eliminates the need to continuously modify web pages every time their script list changes. The `Load` directive gives scripts the power to define exactly which scripts get loaded at runtime.
 
