@@ -1,17 +1,18 @@
+
 ajile
 =====
 
 __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables namespace creation and on-demand script loading in browser-based JavaScript environments.
 
-+ [README](https://github.com/iskitz/ajile#readme)
-+ __Play with Demos__
++ [Intro](https://github.com/iskitz/ajile#readme)
++ __Demos__
 	+ [API Examples](http://ajile.net/examples/Examples.htm)
 	+ [Load Google Maps v2](http://ajile.net/tests/google/v2.htm)
 	+ [Load Google Maps v3](http://ajile.net/tests/google/v3.htm)
-+ [Run Tests](http://ajile.net/tests/jasmine/)
++ [Tests](http://ajile.net/tests/jasmine/)
 + [Download](http://ajile.net/download/)
-+ [Start Using](https://github.com/iskitz/ajile/wiki/Using-Ajile)
-+ [Learn More](http://ajile.net/)
++ [Usage](https://github.com/iskitz/ajile/wiki/Using-Ajile)
++ [More](http://ajile.net/)
 
 ## Release History
 
@@ -201,4 +202,3 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 		+ Simplified external script loading via:
 			+ HTML DOM Insertion of local JavaScript files.
 			+ HTML DOM Insertion of remote JavaScript files without same-origin restrictions.
-
