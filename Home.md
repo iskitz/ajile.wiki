@@ -185,7 +185,7 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 	+ __Improved:__ General cleanup (dead code removal, etc.).
 
 + 2005.09.30: [__Ajile 0.3.6b__](http://prdownloads.sourceforge.net/ajile/Ajile.0.3.6b.zip?download)
-	+ Ajile 0.3.6b is the first release of __Ajile__, previously known as __JSPackaging__. This release introduces a stable and more reliable approach to dynamic JavaScript importing and loading.
+	+ Ajile 0.3.6b is the first release of [__Ajile__](http://ajile.net/), previously known as [__JSPackaging__](http://sourceforge.net/projects/jspackaging/). This release introduces a stable and more reliable approach to dynamic JavaScript importing and loading.
 	+ __New:__ Renamed __JSPackaging__ to __Ajile__, a play on the word agile, meaning fast, light and nimble.
 	+ __New:__ Now automatically identifies and loads a HTML page's JavaScript file[s].
 
@@ -195,7 +195,7 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 	+ Ease of use was a key focus in this release filled with improvements and new functionality.
 
 + 2003.11.19: [__JSPackaging 1.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
-	+ [Michael Lee (iskitz)](https://github.com/iskitz) created the __JSPackaging__ client-side JavaScript module to eliminate the name and scope collisions that can occur when including multiple external JavaScript files within a HTML document. JSPackaging provides an API for:
+	+ [Michael Lee (iskitz)](https://github.com/iskitz) created the [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) client-side JavaScript module to eliminate the name and scope collisions that can occur when including multiple external JavaScript files within a HTML document. JSPackaging provides an API for:
 		+ Defining namespaces that can be used for encapsulating data and functionality.
 		+ Defining script dependencies.
 		+ Simplified external script loading via:
