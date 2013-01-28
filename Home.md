@@ -1,7 +1,7 @@
 ajile
 =====
 
-__A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables namespace creation and on-demand script loading in browser-based JavaScript environments.
+`a`dvanced `j`avaScript `i`mporting & `l`oading `e`xtension enables namespace creation and on-demand script loading in browser-based JavaScript environments.
 
 + [__Intro__](https://github.com/iskitz/ajile#readme)
 + __Demos__
@@ -14,6 +14,32 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 + [__More__](http://ajile.net/)
 
 ## Release History
+
++ 2013.01.28: [__Ajile 1.5.0__](https://github.com/iskitz/ajile/blob/ba9c248670b1744707ba94abe0dfc048de973a63/lib/ajile/com.iskitz.ajile.1.5.0.src.js)
+	+ __Improved:__ Won't cloak modules that haven't completely loaded.
+	+ __Improved:__ Don't cloak core Object and Function objects.
+	+ __Improved:__ Correctly detect namespace options.
+
+
++ 2013.01.27: [__Ajile 1.4.5__](https://github.com/iskitz/ajile/blob/baec1715407e5140a4475eff3d27838f80da2db7/lib/ajile/com.iskitz.ajile.src.js)
+	+ __New:__ Guaranteed load order in modern browsers via hacky script.async support.
+	+ __Improved:__ Notifies all named, generic, and internal import listeners.
+	+ __Improved:__ Compatibility: WebWorkers and nodeJS: Removed "window" from all window.clear* and window.set* timer statements.
+	+ __Improved:__ Compatibility: WebKit 125.4: Commented callback function names.
+	+ __Improved:__ Added a "global" reference to __ajile__'s closure.
+	+ __Improved:__ Replaced all non-window-specific "window" with the global reference.
+	+ __Improved:__ Minor Code Cleanup: Load().
+
++ 2013.01.27: [__Ajile 1.3.8__](https://github.com/iskitz/ajile/blob/9be2d49ba499561510baf603cd77ad178d55d429/lib/ajile/com.iskitz.ajile.1.3.8.src.js)
+	+ __New:__ Supports global property import listeners.
+ 	+ __New:__ Supports `Ajile.AddImportListener ("ShortName", ...);`
+ 	+ __Improved:__ `Import()`, `ImportAs()` and `Include()` first check if module's in-memory.
+	+ __Improved:__ `Import()`, `ImportAs()` and `Include()` used after `Ajile.Unload()` will re-fetch the module's script.
+	+ __Improved:__ `Import()`, `ImportAs()` and `Include()` auto-resolve paths using the module's namespace notation.
+	+ __Improved:__ Faster and more stable import notifications.
+	+ __Improved:__ Faster namespace path resolution; ~98% less comparisons, 30% in worst case.
+ 	+ __Improved:__ Minor Code Cleanup: Load() and internal import methods.
+
 
 + 2007.12.30: [__Ajile 1.2.1__](http://prdownloads.sourceforge.net/ajile/Ajile.1.2.1.zip?download)
 	+ __New:__ iCab 3.0.3+, OmniWeb 5.6+, Opera 5+, and SeaMonkey 1.0+ support.
