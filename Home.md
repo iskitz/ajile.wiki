@@ -177,7 +177,7 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 	+ __New:__ Load-time option setting (set options in Ajile's src tag).
 	+ __New:__ `Import` event notification.
 	+ __New:__ Version detection from filename.
-	+ __Improved:__ MVC support with per-page auto-loaders that replace version 0.5.5's shared auto-loader.
+	+ __Improved:__ MVC support with per-page auto-loaders that replace version 0.5.5's shared auto-loader (i.e. for MyPage.htm auto-load MyPage.js).
 	+ __Improved:__ Support wildcard imports for single file namespaces.
 	+ __Improved:__ Programmatic option setting.
 	+ __Improved:__ Greater packaging flexibility (not just '.' or '/')
@@ -231,9 +231,9 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 
 ***
 + 2005.09.30: [__ajile 0.3.6b__](http://prdownloads.sourceforge.net/ajile/Ajile.0.3.6b.zip?download)
-	+ __ajile__ 0.3.6b is the first release of [__ajile__](http://ajile.net/), previously known as [__JSPackaging__](http://sourceforge.net/projects/jspackaging/). This release introduces a stable and more reliable approach to dynamic JavaScript importing and loading.
+	+ [__ajile__](http://ajile.net/) is [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) enhanced and reborn.
 	+ __New:__ Renamed __JSPackaging__ to __ajile__, a play on the word agile, meaning fast, light and nimble.
-	+ __New:__ Now automatically identifies and loads a HTML page's JavaScript file[s].
+	+ __Improved:__ Provides a stable and more reliable approach to dynamic script loading and importing.
 
 ***
 + 2004.05.05: [__JSPackaging 2.1__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.1.zip?download)
@@ -244,7 +244,7 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 
 ***
 + 2003.11.19: [__JSPackaging 1.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
-	+ [Michael Lee (iskitz)](https://github.com/iskitz) created [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) to eliminate the client-side JavaScript global scope property name conflicts that easily occur when using multiple JavaScript files or snippets within a single HTML document. JSPackaging provides an API for:
+	+ [Michael Lee (iskitz)](https://github.com/iskitz) created [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) to eliminate the global scope name conflicts that easily occur when using multiple JavaScript files or snippets within a single HTML document. JSPackaging provides an API for:
 		+ Defining namespaces for encapsulating data and functionality.
 		+ Defining script dependencies.
 		+ Simplified external script loading via:
