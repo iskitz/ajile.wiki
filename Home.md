@@ -240,7 +240,7 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 
 ***
 + 2004.02.08: [__JSPackaging 2.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.0.zip?download)
-	+ New functionality plus ease of use and many other improvements.
+	+ New functionality, improved ease of use, and many other improvements.
 
 ***
 + 2003.11.19: [__JSPackaging 1.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
