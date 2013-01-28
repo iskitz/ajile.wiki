@@ -244,7 +244,7 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 
 ***
 + 2003.11.19: [__JSPackaging 1.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
-	+ [Michael Lee (iskitz)](https://github.com/iskitz) created [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) to eliminate the client-side JavaScript name and scope collisions that often can occur when using multiple JavaScript libraries or files within a single HTML document. JSPackaging provides an API for:
+	+ [Michael Lee (iskitz)](https://github.com/iskitz) created [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) to eliminate the client-side JavaScript global scope property name conflicts that easily occur when using multiple JavaScript files or snippets within a single HTML document. JSPackaging provides an API for:
 		+ Defining namespaces for encapsulating data and functionality.
 		+ Defining script dependencies.
 		+ Simplified external script loading via:
