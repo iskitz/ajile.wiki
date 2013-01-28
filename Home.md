@@ -1,8 +1,8 @@
 ajile
 =====
 
-`a`dvanced `j`avaScript `i`mporting & `l`oading `e`xtension enables namespace creation and on-demand script loading in browser-based JavaScript environments.
-
+__A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables namespace creation and on-demand script loading in browser-based JavaScript environments.
+ 
 + [__Intro__](https://github.com/iskitz/ajile#readme)
 + __Demos__
 	+ [API Examples](http://ajile.net/examples/Examples.htm)
