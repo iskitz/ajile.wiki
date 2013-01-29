@@ -15,6 +15,13 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 
 ## Release History
 
++ 2013.01.29: [__ajile 1.5.3__](https://github.com/iskitz/ajile/blob/bbaf722e39bd38502b7bfe8a506ecfe6bd3f5998/lib/ajile/com.iskitz.ajile.1.5.3.src.js)
+	+ __Improved:__ Refactored cloaking to correctly decide when modules can and should be cloaked.
+	+ __Improved:__ Enables automatic cloaking during __ajile__'s creation.
+	+ __Improved:__ Disables automatic cloaking when __ajile__ is unloaded.
+
+***
+
 + 2013.01.28: [__ajile 1.5.0__](https://github.com/iskitz/ajile/blob/ba9c248670b1744707ba94abe0dfc048de973a63/lib/ajile/com.iskitz.ajile.1.5.0.src.js)
 	+ __Improved:__ Fixed bug where aggressive cloaking stopped modules from being evaluated.
 	+ __Improved:__ Fixed bug that caused cloaking of JavaScript's core Object and Function types.
