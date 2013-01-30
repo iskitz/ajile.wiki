@@ -12,4 +12,4 @@ __A__dvanced __J__avaScript __I__mporting & __L__oading __E__xtension enables na
 + [__Release History__](https://github.com/iskitz/ajile/wiki/Release-History)
 + [__Usage__](https://github.com/iskitz/ajile/wiki/Using-Ajile)
 + [__Tests__](http://ajile.net/tests/jasmine/)
-+ [__More...__](http://ajile.net/)
++ [__http://ajile.net/__](http://ajile.net/)
