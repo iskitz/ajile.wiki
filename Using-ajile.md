@@ -1,21 +1,22 @@
+
 ## Setup
 
-Ajile can be used with inline and external scripts.
+__ajile__ can be used with inline and external scripts.
 
-+ To get started, include Ajile within a web page as shown:
++ To get started, include __ajile__ within a web page as shown:
 
 	`<script type="text/javascript" src="path/to/com.iskitz.ajile.js"></script>`
 
-+ Next, create an external script file with the same name as the web page (i.e. `MyPage.js` for `MyPage.htm`). Ajile will now automatically load the external script whenever the web page is loaded.
++ Next, create an external script file with the same name as the web page (i.e. `MyPage.js` for `MyPage.htm`). __ajile__ will now automatically load the external script whenever the web page is loaded.
 
-+ To disable Ajile's automatic script loading include Ajile within your web page with the `mvcoff` and `mvcshareoff` load-time options as shown:
++ To disable Ajile's automatic script loading include __ajile__ within your web page with the `mvcoff` and `mvcshareoff` load-time options as shown:
 
 	`<script type="text/javascript" src="path/to/com.iskitz.ajile.js?mvcoff,mvcshareoff"></script>`
 
 
 ## Loading a Script
 
-Ajile provides the `Load` directive for loading arbitrary scripts. The following example demonstrates its use:
+__ajile__ provides the `Load` directive for loading arbitrary scripts. The following example demonstrates its use:
 
 	Load ("http://ajile.iskitz.com/examples/scripts/LoadExample.js");
 
@@ -24,7 +25,7 @@ In the above example the `LoadExample.js` script is dynamically loaded into the 
 
 ## Defining a Namespace
 
-Ajile provides the `Namespace` directive for defining namespaces. The following example demonstrates its use:
+__ajile__ provides the `Namespace` directive for defining namespaces. The following example demonstrates its use:
 
 	Namespace ("com.iskitz.ajile.examples");
 
@@ -35,33 +36,33 @@ Ajile provides the `Namespace` directive for defining namespaces. The following 
 
 In the above example the `com.iskitz.ajile.examples` namespace is created and the `NamespaceExample` module is added to it. A reversed domain name is used as the namespace to assure that the module is uniquely named. The ability to uniquely identify modules is especially important when using multiple modules from varied sources within the same page or site.
 
-When working with modules within an Intranet or non-Internet environment, it may be sufficient to use simpler namespaces. Ajile provides the flexibility to create as simple or as complex a namespace as desired.
+When working with modules within an Intranet or non-Internet environment, it may be sufficient to use simpler namespaces. __ajile__ provides the flexibility to create as simple or as complex a namespace as desired.
 
 
 ## Packaging a Module
 
-Once a module is created as shown in the __Defining a Namespace__ section, it must be packaged so that it can be included or imported. Ajile supports packaging By File Name and By File Path.
+Once a module is created as shown in the __Defining a Namespace__ section, it must be packaged so that it can be included or imported. __ajile__ supports packaging By File Name and By File Path.
 
 
 ### By File Name
 
 To package the `NamespaceExample` module shown in the __Defining a Namespace__ section By File Name, save the module's source code in a file named: `com.iskitz.ajile.examples.NamespaceExample.js`
 
-Next, place that file in the same directory as the Ajile module as follows:
+Next, place that file in the same directory as the __ajile__ module as follows:
 
 	< ajile path >/com.iskitz.ajile.examples.NamespaceExample.js
 
-__NOTE:__ Ajile supports naming the file using any valid operating system filename character in place of the dot (.) character except immediately before the file's extension i.e.: `com_iskitz_ajile_examples_NamespaceExample.js`
+__NOTE:__ __ajile__ supports naming the file using any valid operating system filename character in place of the dot (.) character except immediately before the file's extension i.e.: `com_iskitz_ajile_examples_NamespaceExample.js`
 
 ### By File Path
 
-To package the `NamespaceExample` module shown in the __Defining a Namespace__ section By File Path, save the `NamespaceExample` module's source code in a similarly named file within the Ajile module's directory as shown here:
+To package the `NamespaceExample` module shown in the __Defining a Namespace__ section By File Path, save the `NamespaceExample` module's source code in a similarly named file within the __ajile__ module's directory as shown here:
 
 	< ajile path >/com/iskitz/ajile/examples/NamespaceExample.js
 
 ## Importing a Module
 
-As effective as namespaces can be in promoting interoperability, they can complicate development by requiring the use of long module names. Ajile addresses this issue by providing the `Import` directive.
+As effective as namespaces can be in promoting interoperability, they can complicate development by requiring the use of long module names. __ajile__ addresses this issue by providing the `Import` directive.
 
 ### The Import directive provides these key benefits:
 
@@ -128,7 +129,7 @@ The following is the content of the `Simple` module:
 
 ## Importing with Aliases
 
-When importing multiple modules it is possible to encounter naming conflicts. Ajile provides the `ImportAs` directive as a solution to this problem.
+When importing multiple modules it is possible to encounter naming conflicts. __ajile__ provides the `ImportAs` directive as a solution to this problem.
 
 The `ImportAs` directive provides two benefits in addition to those provided by the `Import` directive:
 
