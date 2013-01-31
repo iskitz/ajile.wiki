@@ -237,7 +237,7 @@
 	+ __New: API:__ `Ajile.GetVersion()` returns __ajile__'s version.
 	+ __New: API:__ `Import()` allows using wildcards (i.e. `Import ("com.iskitz.js.examples.*");`).
 	+ __New: API:__ `Package()` allows specifying a default path and packaging style to be used for loading all scripts within that package.
-	+ __New:__ Adds `window.addEventListener()` functionality in environments [IE] where that API is unsupported.
+	+ __New:__ Adds `window.addEventListener()` functionality in environments [IE] where that API is unsupported via custom DOM 2 EventTarget modules.
 	+ __New:__ Automatically detects and uses __ajile__'s own path as the base path from which to load imported scripts. If that detection fails it uses the location of the first import.
 	+ __New:__ Automatically detects and uses __ajile__'s packaging style as the default for imports. If that detection fails, it defaults to dot-delimited file style packaging.
 	+ __New:__ Logs information about various steps to the window's status bar if debugging is enabled.
