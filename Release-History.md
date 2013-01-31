@@ -212,7 +212,7 @@
 
 ***
 + 2005.11.01: [__ajile 0.3.7__](http://prdownloads.sourceforge.net/ajile/Ajile.0.3.7.zip?download)
-	+ __Improved:__ Namespace changed to `com.iskitz.ajile`.
+	+ __New: API:__ `com.iskitz.ajile` is __ajile__'s new namespace.
 	+ __Improved:__ Fixed bug with automatic path detection for imports.
 	+ __Improved:__ Single module for DOM 2 EventTarget emulation.
 	+ __Improved:__ Compressed __ajile__ and DOM 2 EventTarget modules.
