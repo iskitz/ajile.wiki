@@ -221,9 +221,34 @@
 
 ***
 + 2005.09.30: [__ajile 0.3.6b__](http://prdownloads.sourceforge.net/ajile/Ajile.0.3.6b.zip?download)
-	+ [__ajile__](http://ajile.net/) is [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) enhanced and reborn.
-	+ __New:__ Renamed __JSPackaging__ to __ajile__, a play on the word agile, meaning fast, light and nimble.
-	+ __Improved:__ Provides a stable and more reliable approach to dynamic script loading and importing.
+	+ __New:__ Renamed [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) to [__ajile__](http://ajile.net/), a play on the word agile, meaning fast, light and nimble.
+	+ __New:__ Supports Microsoft Internet Explorer 6+, Mozilla FireFox 1.0+, Blazer 3.0 on Treo 600, requires JavaScript 1.4+, ECMA-262, Edition 3+, or JScript 5.0.
+	+ __New: API:__ `com.iskitz.js.ajile` is __ajile__'s new namespace.
+	+ __New: API:__ `JSImport()` is now `Import()`.
+	+ __New: API:__ `JSLoad()` is now `Load()`.
+	+ __New: API:__ `JSPackage()` is now `Package()`.
+	+ __New: API:__ `JSPackageException()` is now `PackageException()`.
+	+ __New: API:__ `JSPackaging.CompleteImports()` has been removed.
+	+ __New: API:__ `JSPackaging.JSPacked()` has been removed.
+	+ __New: API:__ `JSPackaging.SetBasePath()` has been removed.
+	+ __New: API:__ `Ajile.DIR_NAMESPACE` for specifying folder-style packaging when using `Import()`.
+	+ __New: API:__ `Ajile.DOT_NAMESPACE` for specifying dot-delimited file-style packaging when using `Import()`.
+	+ __New: API:__ `Ajile.EnableDebugging ([boolean])` toggles on/off __ajile__'s logging to the window's status bar.
+	+ __New: API:__ `Ajile.GetVersion()` returns __ajile__'s version.
+	+ __New: API:__ `Import()` allows using wildcards (i.e. `Import ("com.iskitz.js.examples.*");`).
+	+ __New: API:__ `Package()` allows specifying a default path and packaging style to be used for loading all scripts within that package.
+	+ __New:__ Adds `window.addEventListener()` functionality in environments [IE] where that API is unsupported.
+	+ __New:__ Automatically detects and uses __ajile__'s own path as the base path from which to load imported scripts. If that detection fails it uses the location of the first import.
+	+ __New:__ Automatically detects and uses __ajile__'s packaging style as the default for imports. If that detection fails, it defaults to dot-delimited file style packaging.
+	+ __New:__ Logs information about various steps to the window's status bar if debugging is enabled.
+	+ __New:__ Ensures that loaded script's language property is always set, default is `JavaScript`.
+	+ __Improved:__ Uses window's `onload` event to complete pending imports, no longer using timer to poll.
+	+ __Improved:__ Uses window's `onerror` event to suppress [IE's] javascript error popup dialogs.
+	+ __Improved:__ Uses window's `onunload` event to unload __ajile__ from the window's context and remove `window.addEventListener` augmentation.
+	+ __Improved:__ Aborts initialization if the environment's DOM doesn't support dynamic script element insertion (i.e. `document.createElement ("script");`).
+	+ __Improved:__ Cache's the document's `HEAD` to avoid re-querying the DOM for it on every `Load()` and `Import()`.
+	+ __Improved:__ `Load()` uses `document.write` in environments that don't support DOM script insertion (i.e. Blazer 3.0 on Treo 600).
+	+ __Improved:__ `Import()` protects against overriding core DOM types (e.g. `Node`, `NodeList`, `MouseEvent`).
 
 ***
 + 2004.05.05: [__JSPackaging 2.1__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.1.zip?download)
