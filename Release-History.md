@@ -1,3 +1,11 @@
++ 2013.02.01: [__ajile 1.5.5__](https://github.com/iskitz/ajile/blob/de6e1d74a1fcae29d827ce2506570b317478995c/lib/ajile/com.iskitz.ajile.1.5.5.src.js)
+	+ __New: Tests:__ Added `Ajile.Unload()` test case to verify fix for __ajile__ 1.4.5's regression.
+	+ __Improved:__ Fixed `Ajile.Unload()` regression caused by __ajile__ 1.4.5's new `global` reference.
+	+ __Improved: Tests:__ Major code cleanup; clarified messages and reordered `Ajile.AddImportListener()` tests.
+	+ __Improved:__ Minor cloaking code cleanup.
+
+***
+
 + 2013.01.29: [__ajile 1.5.3__](https://github.com/iskitz/ajile/blob/bbaf722e39bd38502b7bfe8a506ecfe6bd3f5998/lib/ajile/com.iskitz.ajile.1.5.3.src.js)
 	+ __Improved:__ Refactored cloaking to correctly decide when modules can and should be cloaked.
 	+ __Improved:__ Enables automatic cloaking during __ajile__'s creation.
