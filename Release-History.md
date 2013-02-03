@@ -19,7 +19,7 @@
 	+ __Improved:__ Fixed bug in detecting a namespace's load-time options.
 
 ***
-+ 2013.01.27: [__ajile 1.4.5__](https://github.com/iskitz/ajile/blob/baec1715407e5140a4475eff3d27838f80da2db7/lib/ajile/com.iskitz.ajile.src.js)
++ 2013.01.27: [__ajile 1.4.5__](https://github.com/iskitz/ajile/blob/baec1715407e5140a4475eff3d27838f80da2db7/lib/ajile/com.iskitz.ajile.1.4.5.src.js)
 	+ __New:__ [Ensures the execution order](https://developer.mozilla.org/en-US/docs/HTML/Element/script#Attributes) of loaded and imported scripts in modern browsers via `script.async=false`.
 	+ __Improved:__ Fixed bug that skipped notifying internal import listeners.
 	+ __Improved:__ __Compatibility:__ WebWorkers and nodeJS: Removed [unnecessary `window` reference](http://www.whatwg.org/specs/web-apps/current-work/multipage/timers.html) from all `window.clear*` and `window.set*` timer statements.
