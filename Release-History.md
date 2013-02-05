@@ -1,6 +1,6 @@
 + 2013.02.05: [__ajile 1.6.8__](http://prdownloads.sourceforge.net/ajile/ajile.1.6.8.zip?download)
-	+ __New:__ ...
-	+ __Improved:__ ...
+	+ __Improved: Compatibility:__ WebKit 125.4: Commented-out un-parsable callback function names.
+	+ __Improved:__ Minor refactoring and cleanup of import listener removal and notification logic.
 
 ***
 
