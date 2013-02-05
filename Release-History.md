@@ -5,8 +5,18 @@
 ***
 
 + 2013.02.04: [__ajile 1.6.1__](http://prdownloads.sourceforge.net/ajile/ajile.1.6.1.zip?download)
-	+ __New:__ ...
-	+ __Improved:__ ...
+	+ __New:__ Supports `Ajile.AddImportListener (["Module","globalProperty","namespaced.Module"], function(){});`.
+	+ __New: Tests:__ `Ajile.AddImportListener (["Module","globalProperty","namespaced.Module"], function(){});`.
+	+ __Improved:__ `Ajile.AddImportListener()`: All listeners now added before dispatching instant notifications.
+	+ __Improved:__ `Ajile.AddImportListener()`: All notifications now sent asynchronously and tracked for canceling.
+	+ __Improved:__ `Ajile.RemoveImportListener()`: Cancels all pending dispatched notifications.
+	+ __Improved: Tests:__ `Ajile.AddImportListener()`: All tests moved out of __net...Ajile__ suite into new __net...Ajile.AddImportListener__ test suite module.
+	+ __Improved: Tests:__ Fixed `Ajile.AddImportListener ("something.existing", function...); Import ("something.existing");` test.
+	+ __Improved: Build: build/stage:__ Created to store staging resources.
+	+ __Improved: Build: build.sh:__ Updated to use resources in __/build/stage__ plus minor cleanup.
+	+ __Improved: Build:__ Removed unused build tools (crunchinator, packer, and custom_rhino.jar).
+	+ __Improved:__ Default module path set to __/use/__ for environments unable to auto-detect __ajile__'s path.
+	+ __Improved:__ Added internal `isArray()` to help with Array detection, falls back to `Array.isArray()` where available.
 
 ***
 
