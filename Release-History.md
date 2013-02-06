@@ -1,3 +1,11 @@
++ 2013.02.06: [__ajile 1.7.2__](http://prdownloads.sourceforge.net/ajile/ajile.1.7.2.zip?download)
+	+ __Improved:__ Initialization: Faster and simplified incompatibility detection.
+	+ __Improved:__ Initialization: Simplified re-initialization detection.
+	+ __Improved:__ Initialization: Removed unnecessary attempt to cloak __ajile__'s instance object.
+	+ __Improved:__ Minor code cleanup.
+
+***
+
 + 2013.02.05: [__ajile 1.6.8__](http://prdownloads.sourceforge.net/ajile/ajile.1.6.8.zip?download)
 	+ __Improved: Compatibility:__ WebKit 125.4: Commented-out un-parsable callback function names.
 	+ __Improved:__ Minor refactoring and cleanup of import listener removal and notification logic.
