@@ -83,12 +83,28 @@
 
 ***
 + 2007.12.25: [__ajile 1.1.5__](http://prdownloads.sourceforge.net/ajile/Ajile.1.1.5.zip?download)
+	+ __New:__ Supports iCab via `Load()` with `document.write()`.
+	+ __Improved:__ __ajile__'s definition closure is now a self-executing function.
+	+ __Improved:__ __ajile__'s version is available as a parameter to its self-executing closure.
+	+ __Improved:__ __ajile__'s version is set to the closure's parameter when not detectable or available.
+	+ __Improved:__ __ajile__'s version added its attribution message.
+	+ __Improved:__ Early __ajile__ initialization and/or incompatibility detection and avoid's re-initialization unless overriding is enabled.
+	+ __Improved:__ Attempts to cloak __ajile__'s instance during initialization.
+	+ __Improved:__ Detects Internet Explorer using conditional compilation comment.
+	+ __Improved:__ Fixed Internet Explorer & WebKit double-load bug.
+	+ __Improved:__ `Load()`: Better script container detection.
+	+ __Improved:__ `SetLegacy()`: Ensures that __Ajile__ is an object.
+	+ __Improved:__ Logging: Fixed regular expression used to detect calling functions' names.
+	+ __Improved:__ Logging: Enabled levels (i.e error, info, warn).
+	+ __Improved:__ Adds `undefined` property to global scope for pre-ECMAScript 3 environments.
+	+ __Improved:__ Replaced all `null` comparisons and default values with `undefined`.
+	+ __Improved:__ Minor whitespace code cleanup and refactoring of internal `SimpleSet` type.
 
 ***
 + 2007.10.05: [__ajile 0.9.9.2__](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.2.zip?download)
-	+ __Improved:__ IE support via refactored `Ajile.Unload()`.
+	+ __Improved:__ Fixed Internet Explorer support via refactored `Ajile.Unload()`.
 	+ __Improved:__ Fixed logging typo caused by __ajile__ 0.9.9's refactoring.
-	+ __Improved:__ Safari support via `Namespace` in SyntaxHighlighter.
+	+ __Improved:__ Safari support of Examples page via `Namespace` in SyntaxHighlighter.
 
 ***
 + 2007.09.28: [__ajile 0.9.9.1__](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.9.1.zip?download)
@@ -133,7 +149,7 @@
 
 ***
 + 2007.07.24: [__ajile 0.9__](http://prdownloads.sourceforge.net/ajile/Ajile.0.9.zip?download)
-	+ __New:__ Supports all Firefox, IE 4.01+, and Netscape 6.0.1+ browsers.
+	+ __New:__ Supports all Firefox, Internet Explorer 4.01+, and Netscape 6.0.1+ browsers.
 	+ __New:__ `Ajile.Unload([ns|module])` for namespace & module unloading.
 	+ __New:__ Now uses jsUnit as testing framework.
 	+ __New:__ Debug log integration with Firebug, MochiKit, & YUI loggers.
