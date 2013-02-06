@@ -1,4 +1,4 @@
-+ 2013.02.06: [__ajile 1.7.2__](http://prdownloads.sourceforge.net/ajile/ajile.1.7.2.zip?download)
++ 2013.02.06: [__ajile 1.7.3__](http://prdownloads.sourceforge.net/ajile/ajile.1.7.3.zip?download)
 	+ __Improved:__ Initialization: Faster and simplified incompatibility detection.
 	+ __Improved:__ Initialization: Simplified re-initialization detection.
 	+ __Improved:__ Initialization: Removed unnecessary attempt to cloak __ajile__'s instance object.
