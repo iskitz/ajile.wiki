@@ -306,10 +306,17 @@
 
 ***
 + 2004.05.05: [__JSPackaging 2.1__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.1.zip?download)
+	+ ...
 
 ***
 + 2004.02.08: [__JSPackaging 2.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.0.zip?download)
 	+ New functionality, improved ease of use, and many other improvements.
+	+ __New: API:__ `JSBasePath()`: Sets the default location from which to load external scripts.
+	+ __New: API:__ `JSPacked()`: Specifies use of filename-packed vs. directory-expanded (default) packaging.
+	+ __New: API:__ `JSImport()`: Added `packed` argument to support filename-packaging.
+	+ __Improved:__ `JSImport()`: No longer uses `eval()` to created namespaced modules..
+	+ __Improved:__ Suppresses error popup windows for less disruptive user experience.
+	+ ...
 
 ***
 + 2003.11.19: [__JSPackaging 1.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
