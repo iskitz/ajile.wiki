@@ -1,8 +1,30 @@
 + 2013.02.12: [__ajile 1.9.3__](http://prdownloads.sourceforge.net/ajile/ajile.1.9.3.zip?download)
-	+ __New:__ ...
-	+ __New: Tests:__ ...
-	+ __Improved:__ ...
-	+ __Improved: Tests:__ ...
+	+ __New:__ `Ajile.AddImportListener()`: Notifications provide an object that contains references to the imported module[s] name[s], value[s] and callbacks plus an error field [not yet supported] for any errors that may have occurred. For backwards compatibility the object evaluates to the imported item's name when treated as a string.
+	+ __New: Tests:__ `Ajile.RemoveImportListener()`: Added tests for all listener types (global property, Import, ImportAs, Include, and multi-item).
+	+ __New: Tests:__ `Ajile.Unload()`: Added single-level namespaced module test.
+	+ __Improved:__ `Ajile.AddImportListener()`: Fixed bug that added generic listeners as internal listeners when used as `(alias = Ajile.AddImportListener)(...)`.
+	+ __Improved:__ `Ajile.AddImportListener()`: Fixed bug that caused removing multi-item listeners to fail due to not tracking the original callback when the listener was added.
+	+ __Improved:__ `Ajile.AddImportListener()`: Stops import listener thread immediately after successfully importing an item instead of waiting for listener to timeout.
+	+ __Improved: Compatibility:__ WebKit 125.4: `Ajile.AddImportListener()`: Refactored to support callback function names by not using function expressions.
+	+ __Improved:__ `Ajile.Unload()`: Fixed bug with unloading single-level namespaces.
+	+ __Improved:__ `ImportAs()`: Fixed bug with not detecting a module/namespace assigned to a falsey value.
+	+ __Improved:__ `ImportAs()`: Fixed bug with not sending notifications when importing something that was previously imported.
+	+ __Improved:__ Fixed bug with detecting DOM Level 1 & 2 support.
+	+ __Improved:__ `Ajile.RemoveImportListener()`: Fixed bug with not being able to remove multi-item listeners due to a mismatch between the external callback supplied and internal callback actually used.
+	+ __Improved:__ `Ajile.RemoveImportListener()`: Handles new notification object sent to listeners during notification.
+	+ __Improved:__ `Ajile.RemoveImportListener()`: Ensures cancellation of pending notifications by using notification thread ids stored via `Ajile.AddImportListener()`.
+	+ __Improved:__ Minor code cleanup: Code cleanup; API compatibility comments, cloaking, generic listeners, version setting logic, importing, and notifications.
+	+ __Improved: Docs:__ Ajile-Help.htm: Added GitHub Issues link and set Yahoo! Group as "(archive)".
+	+ __Improved: Docs:__ Ajile-Overview.htm: Added link to license.
+	+ __Improved: Docs:__ Ajile-Overview.htm: Rewrote Description and updated Features and Supported Versions section.
+	+ __Improved: Docs:__ Ajile-License.htm: Added links to MPL and ajile.net.
+	+ __Improved: Tests:__ Refactored test suite to use multi-item listener and new listener notification object.
+	+ __Improved: Tests:__ Fixed bug that caused an error when trying to auto-switch from error to full results.
+	+ __Improved: Tests:__ `Ajile`, `Import`, `ImportAs`, `Include`, `Namespace`: Updated messages to be simple and user-friendly; BDD-style.
+	+ __Improved: Tests:__ `Ajile`, `Import`, `ImportAs`, `Include`, `Namespace`: Updated "is a method" tests to test for `Function` type.
+	+ __Improved: Tests:__ `Ajile.AddImportListener()`: Rewrote tests to be more robust and jasmine-compliant.
+	+ __Improved: Tests:__ `Ajile.RemoveImportListener()`: Moved to its own test suite module.
+	+ __Improved: Tests:__ Minor code cleanup.
 
 ***
 
