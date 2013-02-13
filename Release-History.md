@@ -13,7 +13,7 @@
 	+ __Improved:__ `Ajile.RemoveImportListener()`: Fixed bug with not being able to remove multi-item listeners due to a mismatch between the external callback supplied and internal callback actually used.
 	+ __Improved:__ `Ajile.RemoveImportListener()`: Handles new notification object sent to listeners during notification.
 	+ __Improved:__ `Ajile.RemoveImportListener()`: Ensures cancellation of pending notifications by using notification thread ids stored via `Ajile.AddImportListener()`.
-	+ __Improved:__ Minor code cleanup: Code cleanup; API compatibility comments, cloaking, generic listeners, version setting logic, importing, and notifications.
+	+ __Improved:__ Minor code cleanup: API compatibility comments, cloaking, generic listeners, version setting logic, importing, and notifications.
 	+ __Improved: Docs:__ Ajile-Help.htm: Added GitHub Issues link and set Yahoo! Group as "(archive)".
 	+ __Improved: Docs:__ Ajile-Overview.htm: Added link to license.
 	+ __Improved: Docs:__ Ajile-Overview.htm: Rewrote Description and updated Features and Supported Versions section.
