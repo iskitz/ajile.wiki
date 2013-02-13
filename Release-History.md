@@ -5,16 +5,15 @@
 	+ __New: Tests:__ `Ajile.RemoveImportListener()`: Moved to its own test suite module and added tests for all listener types (global property, `Import`, `ImportAs`, `Include`, and multi-item).
 	+ __New: Tests:__ `Ajile.Unload()`: Added single-level namespaced module test.
 	+ __Improved:__ `Ajile.AddImportListener()`: Fixed bug that added generic listeners as internal listeners when used as `(alias = Ajile.AddImportListener)(...)`.
-	+ __Improved:__ `Ajile.AddImportListener()`: Fixed bug that caused removing multi-item listeners to fail due to not tracking the original callback when the listener was added.
-	+ __Improved:__ `Ajile.AddImportListener()`: Stops import listener thread immediately after successfully importing an item instead of waiting for listener to timeout.
+	+ __Improved:__ `Ajile.AddImportListener()`: Stops listening for an imported item immediately after it's successfully imported instead of waiting for the listener to timeout.
 	+ __Improved: Compatibility:__ WebKit 125.4: `Ajile.AddImportListener()`: Refactored to support callback function names by not using function expressions.
 	+ __Improved:__ `Ajile.Unload()`: Fixed bug with unloading single-level namespaces.
 	+ __Improved:__ `ImportAs()`: Fixed bug with not detecting a module/namespace assigned to a falsey value.
 	+ __Improved:__ `ImportAs()`: Fixed bug with not sending notifications when importing something that was previously imported.
-	+ __Improved:__ Fixed bug with detecting DOM Level 1 & 2 support.
 	+ __Improved:__ `Ajile.RemoveImportListener()`: Fixed bug with not being able to remove multi-item listeners due to a mismatch between the external callback supplied and internal callback actually used.
 	+ __Improved:__ `Ajile.RemoveImportListener()`: Handles new notification object sent to listeners during notification.
 	+ __Improved:__ `Ajile.RemoveImportListener()`: Ensures cancellation of pending notifications by using notification thread ids stored via `Ajile.AddImportListener()`.
+	+ __Improved:__ Fixed bug with detecting DOM Level 1 & 2 support.
 	+ __Improved:__ Minor code cleanup: API compatibility comments, cloaking, generic listeners, version setting logic, importing, and notifications.
 	+ __Improved: Docs: Ajile-Help.htm:__ Added GitHub Issues link and set Yahoo! Group as "(archive)".
 	+ __Improved: Docs: Ajile-Overview.htm:__ Added link to license.
