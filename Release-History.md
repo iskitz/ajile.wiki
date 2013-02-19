@@ -1,3 +1,8 @@
++ 2013.02.19: [__ajile 1.9.8__](http://prdownloads.sourceforge.net/ajile/ajile.1.9.8.zip?download)
+	+ __Improved:__ ...
+
+***
+
 + 2013.02.12: [__ajile 1.9.3__](http://prdownloads.sourceforge.net/ajile/ajile.1.9.3.zip?download)
 	+ __New:__ `Ajile.AddImportListener()`: Notifications provide an object that contains references to the imported module's name, value and [internal] callback plus an error field [not yet supported] for any errors that occurred. For backwards compatibility, the notification object evaluates to the imported item's name when treated as a string.
 	+ __New: Tests:__ Upgraded to jasmine 1.3.1.
