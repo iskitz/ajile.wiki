@@ -1,5 +1,15 @@
 + 2013.02.19: [__ajile 1.9.8__](http://prdownloads.sourceforge.net/ajile/ajile.1.9.8.zip?download)
-	+ __Improved:__ ...
+	+ __Improved: Compatibility: MSIE:__ Fixed bug caused by IE's disallowing deletion of global members.
+	+ __Improved: Compatibility: MSIE 5.01:__ Replaced all non-`for-in` `in` statements.
+	+ __Improved:__ `Ajile.RemoveImportListener()`: Fixed bug that caused listeners to not be removed.
+	+ __Improved:__ `Ajile.RemoveImportListener()`: Fixed bug that caused listeners to be notified despite being removed.
+	+ __Improved:__ Cloaked objects' `toString()` returns "cloaked".
+	+ __Improved: Play: API Examples:__ Fixed bug in "Using a Wildcard Import" example.
+	+ __Improved: Tests: Compatibility: MSIE:__ `Ajile.RemoveImportListener()` correctly handles single-level namespaces.
+	+ __Improved: Tests: Compatibility: MSIE:__ `Ajile.Unload()` correctly handles single-level namespaces.
+	+ __Improved: Tests: Compatibility: MSIE:__ `Ajile.Unload()` correctly handles `Ajile` namespace.
+	+ __Improved: Tests: Compatibility: MSIE:__ `Import()` correctly handles single-level namespaces.
+	+ __Improved: Tests: Compatibility: MSIE:__ `Namespace()` correctly handles single-level namespaces.
 
 ***
 
