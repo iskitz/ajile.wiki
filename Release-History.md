@@ -1,3 +1,9 @@
++ 2013.03.11: [__ajile 1.9.9__](http://prdownloads.sourceforge.net/ajile/ajile.1.9.9.zip?download)
+	+ __Improved:__ `Ajile.AddImportListener()`: Fixed bug that caused notifications for modules, namespaces and global properties that were removed without using `Ajile.Unload()`.
+	+ __Improved: Tests:__ `Ajile.RemoveImportListener()`: Fixed bug where modules not removed after their tests completed, were polluting subsequent tests and causing intermittent failures.
+
+***
+
 + 2013.02.19: [__ajile 1.9.8__](http://prdownloads.sourceforge.net/ajile/ajile.1.9.8.zip?download)
 	+ __Improved: Compatibility: MSIE:__ Fixed bug caused by IE's disallowing deletion of global members.
 	+ __Improved: Compatibility: MSIE 5.01:__ Replaced all non-`for-in` `in` statements.
