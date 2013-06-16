@@ -1,5 +1,5 @@
 ## ajile:
-__A__synchronous __J__avaScript __I__mports __L__anguage __E__xtension, enables on-demand, asynchronous JavaScript imports and module management in browsers, webviews and other DOM-enabled environments.
+__A__utomatic __J__avaScript __I__mports __L__anguage __E__xtension, enables automatic JavaScript importing and module management in browsers, webviews and other DOM-enabled environments.
  
 + [__Intro__](https://github.com/iskitz/ajile#readme)
 + __Demos__
