@@ -2,10 +2,10 @@ __ajile__: __A__synchronous __J__avaScript __I__mports __L__anguage __E__xtensio
 
 *   [Getting Started](Using-ajile#getting-started)
 *   [Loading Scripts](Using-ajile#loading-scripts)
+    *   [Manually](Using-ajile#manual-script-loading)
     *   [Automatically](Using-ajile#automatic-script-loading)
         *   [Shared Loader](Using-ajile#shared-loader)
         *   [Page Loaders](Using-ajile#page-loaders)
-    *   [Manually](Using-ajile#manual-script-loading)
 *   [Modules](Using-ajile#modules)
     *   [Namespacing](Using-ajile#namespacing)
     *   [Defining](Using-ajile#defining)
@@ -25,13 +25,21 @@ Once that's done, __ajile__'s ready for use!
 
 ## Loading Scripts
 
-__ajile__ provides both [Automatic](Using-ajile#automatic-script-loading) and [Manual](Using-ajile#manual-script-loading) Script Loading.
+__ajile__ provides both [Manual](Using-ajile#manual-script-loading) and [Automatic](Using-ajile#automatic-script-loading) Script Loading.
+
+### Manual Script Loading
+
+Manual script loading loading is done via __ajile__'s [Load()](http://ajile.net/learn/api/Directives.htm#Load) API:
+```
+	Load ("http://ajile.net/play/api/scripts/LoadExample.js");
+```
+In the example above, the `LoadExample.js` script is dynamically loaded into the current page. The [Load()](http://ajile.net/learn/api/Directives.htm#Load) API allows any inline or external script to programmatically load any other inline or external script. It eliminates the need to manually modify pages each time their script list changes. It allows using JavaScript rather than HTML to define exactly which scripts are loaded at runtime.
 
 ### Automatic Script Loading
 
-Automatic script loading uses [Shared](Using-ajile#shared-loader) and [Page](Using-ajile#page-loaders) Loader scripts to get you up and running quickly.
+Automatic script loading uses [Shared](Using-ajile#shared-loader) and [Page](Using-ajile#page-loaders) Loader scripts and is enabled by default to get you up and running quickly.
 
-_**TIP**: Shared and Page Loaders separate HTML and JavaScript to better support the [Model-View-Controller (MVC)](http://www.wikipedia.org/wiki/Model-view-controller) software architecture pattern._
+_**TIP**: Shared and Page Loaders separate HTML and JavaScript which is an important first step towards  developing with the [Model-View-Controller (MVC)](http://www.wikipedia.org/wiki/Model-view-controller) software architecture pattern._
 
 #### Shared Loader
 
@@ -57,14 +65,6 @@ To re-enable page loaders remove the [mvcoff](http://ajile.net/learn/api/Options
 
 _**FYI**: **ajile**'s [API Examples page (api/index.htm)](http://ajile.net/play/api/index.htm) uses its own [page loader (api/index.js)](http://ajile.net/play/api/index.js)._
 
-### Manual Script Loading
-
-Manual script loading loading is done via __ajile__'s [Load()](http://ajile.net/learn/api/Directives.htm#Load) API:
-```
-	Load ("http://ajile.net/play/api/scripts/LoadExample.js");
-```
-
-In the above example the `LoadExample.js` script is dynamically loaded into the current page. The [Load()](http://ajile.net/learn/api/Directives.htm#Load) API provides a way for a script (inline or external) to programmatically load any JavaScript file or code fragment. It eliminates the need to manually modify pages each time their script list changes. It allows using JavaScript rather than HTML to define exactly which scripts are loaded at runtime.
 
 <h2 id="modules">Modules</h3>
 
