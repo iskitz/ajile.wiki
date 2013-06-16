@@ -3,7 +3,7 @@ __A__synchronous __J__avaScript __I__mporting & __L__oading __E__xtension, enabl
  
 + [__About__](https://github.com/iskitz/ajile#readme)
 	+ [Changes](https://github.com/iskitz/ajile/wiki/Release-History)
-	+ [Guide](https://github.com/iskitz/ajile/wiki/Using-Ajile)
+	+ [Usage](https://github.com/iskitz/ajile/wiki/Using-Ajile)
 + __Demos__
 	+ [API Examples](http://ajile.net/play/api/)
 	+ [Loading Google Maps](http://ajile.net/play/google/)
