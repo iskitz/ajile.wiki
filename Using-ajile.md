@@ -1,4 +1,4 @@
-__ajile__: __A__utomatic __J__avaScript __I__mports __L__anguage __E__xtension, enables automatic JavaScript importing and module management in browsers, webviews and other DOM-enabled environments.
+__ajile__: __A__synchronous __J__avaScript __I__mporting & __L__oading __E__xtension, enables asynchronous JavaScript importing, loading and module management in browsers, webviews and other DOM-enabled environments.
 
 *   [Getting Started](Using-ajile#getting-started)
 *   [Loading Scripts](Using-ajile#loading-scripts)
