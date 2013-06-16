@@ -21,7 +21,7 @@ Shared launch script functionality is on by default but can be turned off by set
 ```
 	<script type="text/javascript" src="path/to/com.iskitz.ajile.js?mvcshareoff"></script>
 ```
-To turn on shared launch script functionality either remove the `mvcshareoff` launch option or replace it with `mvcshare`.
+To turn on shared launch script functionality, either remove the `mvcshareoff` launch option or replace it with `mvcshare`.
 
 #### Page Launch Scripts
 
@@ -31,8 +31,9 @@ Page launch script functionality is on by default but can be turned off by setti
 ```
 	<script type="text/javascript" src="path/to/com.iskitz.ajile.js?mvcoff"></script>
 ```
-To turn on page launch script functionality either remove the `mvcoff` launch option or replace it with `mvc`.
+To turn on page launch script functionality, either remove the `mvcoff` launch option or replace it with `mvc`.
 
+__FYI__: __ajile__'s [API Examples Page](http://ajile.net/play/api/index.htm) uses its own [page launch script](http://ajile.net/play/api/index.js). 
 
 ### Manual Script Loading
 
