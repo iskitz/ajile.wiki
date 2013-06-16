@@ -1,11 +1,11 @@
-__ajile__: __A__synchronous __J__avaScript __I__mports __L__anguage __E__xtension, enables on-demand, asynchronous JavaScript imports and module management in browsers, webviews and other DOM-enabled environments.
+__ajile__: __A__utomatic __J__avaScript __I__mports __L__anguage __E__xtension, enables automatic JavaScript importing and module management in browsers, webviews and other DOM-enabled environments.
 
 *   [Getting Started](Using-ajile#getting-started)
 *   [Loading Scripts](Using-ajile#loading-scripts)
     *   [Manually](Using-ajile#manual-script-loading)
     *   [Automatically](Using-ajile#automatic-script-loading)
         *   [Shared Loader](Using-ajile#shared-loader)
-        *   [Page Loaders](Using-ajile#page-loaders)
+        *   [Page Loader](Using-ajile#page-loader)
 *   [Modules](Using-ajile#modules)
     *   [Namespacing](Using-ajile#namespacing)
     *   [Defining](Using-ajile#defining)
@@ -37,7 +37,7 @@ In the example above, the `LoadExample.js` script is dynamically loaded into the
 
 ### Automatic Script Loading
 
-Automatic script loading uses [Shared](Using-ajile#shared-loader) and [Page](Using-ajile#page-loaders) Loader scripts and is enabled by default to get you up and running quickly.
+Automatic script loading uses [Shared](Using-ajile#shared-loader) and [Page](Using-ajile#page-loader) Loader scripts and is enabled by default to get you up and running quickly.
 
 _**TIP**: Shared and Page Loaders separate HTML and JavaScript which is an important first step towards  developing with the [Model-View-Controller (MVC)](http://www.wikipedia.org/wiki/Model-view-controller) software architecture pattern._
 
@@ -53,9 +53,9 @@ To re-enable the shared loader, remove the [mvcshareoff](http://ajile.net/learn/
 
 _**TIP**: The shared loader is useful for loading code that's shared by multiple pages. Social widgets, analytics, and GUI libraries are examples of such shared code. When used, the shared loader is the only script that needs to be updated when the list of scripts being used by multiple pages changes. It removes the need to directly modify each affected page._
 
-#### Page Loaders
+#### Page Loader
 
-Page loaders are page-specific scripts that're automatically loaded whenever their page is launched. They use the same name and location as their page (i.e. `/my/Page.js` for `/my/Page.htm`) and are the primary location for managing all of a page's script(s).
+A Page loader is a page-specific script that's automatically loaded whenever its page is launched. It uses the same name and location as its page (i.e. `/my/Page.js` for `/my/Page.htm`) and is the starting point for all of its page's scripts.
 
 Page loaders are enabled by default but can be disabled by setting the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option in __ajile__'s `script` tag's `src` attribute:
 ```
@@ -63,7 +63,7 @@ Page loaders are enabled by default but can be disabled by setting the [mvcoff](
 ```
 To re-enable page loaders remove the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option or replace it with [mvc](http://ajile.net/learn/api/Options.htm#mvc).
 
-_**FYI**: **ajile**'s [API Examples page (api/index.htm)](http://ajile.net/play/api/index.htm) uses its own [page loader (api/index.js)](http://ajile.net/play/api/index.js)._
+_**FYI**: **ajile**'s [API Examples page (api/index.htm)](http://ajile.net/play/api/index.htm) uses its own [page loader (api/index.js)](http://ajile.net/play/api/index.js) for automatic script loading._
 
 
 <h2 id="modules">Modules</h3>
