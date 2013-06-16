@@ -1,8 +1,10 @@
+__ajile__: __A__synchronous __J__avaScript __I__mports __L__anguage __E__xtension, enables on-demand, asynchronous JavaScript imports and module management in browsers, webviews and other DOM-enabled environments.
+
 *   [Getting Started](Using-ajile#getting-started)
 *   [Loading Scripts](Using-ajile#loading-scripts)
     *   [Automatically](Using-ajile#automatic-script-loading)
-        *   [Shared Launcher](Using-ajile#shared-launcher)
-        *   [Page Launcher](Using-ajile#page-launcher)
+        *   [Shared Loader](Using-ajile#shared-loader)
+        *   [Page Loaders](Using-ajile#page-loaders)
     *   [Manually](Using-ajile#manual-script-loading)
 *   [Modules](Using-ajile#modules)
     *   [Namespacing](Using-ajile#namespacing)
@@ -15,40 +17,45 @@
 
 ## Getting Started
 
-Add this `<script>` tag to any HTML page and set its `src` attribute to __ajile__'s location:
+Getting started with __ajile__ is simple, just add this `<script>` tag to any HTML page and set its `src` attribute to __ajile__'s actual location:
 ```
 	<script type="text/javascript" src="path/to/ajile/com.iskitz.ajile.js"></script>
 ```
+Once that's done, __ajile__'s ready for use!
 
 ## Loading Scripts
 
-__ajile__ provides both [Automatic](Using-ajile#automatic-script-loading) and [Manual](Using-ajile#manual-script-loading) script loading.
+__ajile__ provides both [Automatic](Using-ajile#automatic-script-loading) and [Manual](Using-ajile#manual-script-loading) Script Loading.
 
 ### Automatic Script Loading
 
-Automatic script loading uses [shared](Using-ajile#shared-launcher) and [page](Using-ajile#page-launcher) launcher scripts.
+Automatic script loading uses [Shared](Using-ajile#shared-loader) and [Page](Using-ajile#page-loaders) Loader scripts to get you up and running quickly.
 
-#### Shared Launcher
+_**TIP**: Shared and Page Loaders separate HTML and JavaScript to better support the [Model-View-Controller (MVC)](http://www.wikipedia.org/wiki/Model-view-controller) software architecture pattern._
 
-The shared launcher is the `index.js` script at __ajile__'s location (i.e. `path/to/ajile/index.js`). It automatically loads the same code when launching multiple pages that use the same __ajile__ location. It's enabled by default but can be disabled by setting the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option in __ajile__'s `<script>` tag's src:
+#### Shared Loader
+
+Shared Loader is the script that loads code shared by multiple pages. It's the `index.js` script at __ajile__'s location (i.e. `path/to/ajile/index.js`) that's automatically loaded whenever a page using __ajile__ is launched.
+
+The shared loader is enabled by default but can be disabled by setting the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option in __ajile__'s `<script>` tag's `src` attribute:
 ```
 	<script type="text/javascript" src="path/to/com.iskitz.ajile.js?mvcshareoff"></script>
 ```
-To re-enable it, remove the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option or replace it with [mvcshare](http://ajile.net/learn/api/Options.htm#mvcshare).
+To re-enable the shared loader, remove the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option or replace it with [mvcshare](http://ajile.net/learn/api/Options.htm#mvcshare).
 
-_**TIP**: The shared launcher is useful for loading common code like social widgets and analytics across multiple pages within a site. When scripts need to be added to or removed from all pages they can be changed in the shared `index.js` script without needing to update any of the pages using them._
+_**TIP**: The shared loader is useful for loading code that's shared by multiple pages. Social widgets, analytics, and GUI libraries are examples of such shared code. When used, the shared loader is the only script that needs to be updated when the list of scripts being used by multiple pages changes. It removes the need to directly modify each affected page._
 
-#### Page Launchers
+#### Page Loaders
 
-Page launchers allow page-specific code to be automatically loaded whenever a page is launched. These scripts share their page's location and name (i.e. `/my/Page.js` for `/my/Page.htm`). Page launchers are useful for separating a page's script from its HTML and creating a central location for managing a page's script(s).
+Page loaders are page-specific scripts that're automatically loaded whenever their page is launched. They use the same name and location as their page (i.e. `/my/Page.js` for `/my/Page.htm`) and are the primary location for managing all of a page's script(s).
 
-Page launchers are enabled by default but can be disabled by setting the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option in __ajile__'s `script` tag's src:
+Page loaders are enabled by default but can be disabled by setting the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option in __ajile__'s `script` tag's `src` attribute:
 ```
 	<script type="text/javascript" src="path/to/com.iskitz.ajile.js?mvcoff"></script>
 ```
-To re-enable page launch scripts remove the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option or replace it with [mvc](http://ajile.net/learn/api/Options.htm#mvc).
+To re-enable page loaders remove the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option or replace it with [mvc](http://ajile.net/learn/api/Options.htm#mvc).
 
-_**FYI**: **ajile**'s [API Examples page (api/index.htm)](http://ajile.net/play/api/index.htm) uses its own [page launcher (api/index.js)](http://ajile.net/play/api/index.js)._
+_**FYI**: **ajile**'s [API Examples page (api/index.htm)](http://ajile.net/play/api/index.htm) uses its own [page loader (api/index.js)](http://ajile.net/play/api/index.js)._
 
 ### Manual Script Loading
 
