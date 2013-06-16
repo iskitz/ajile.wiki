@@ -29,7 +29,7 @@ __ajile__ provides both [Manual](Using-ajile#manual-script-loading) and [Automat
 
 ### Manual Script Loading
 
-Manual script loading loading is done via __ajile__'s [Load()](http://ajile.net/learn/api/Directives.htm#Load) API:
+Manual script loading is done via __ajile__'s [Load()](http://ajile.net/learn/api/Directives.htm#Load) API:
 ```
 	Load ("http://ajile.net/play/api/scripts/LoadExample.js");
 ```
