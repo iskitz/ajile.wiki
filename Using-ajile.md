@@ -39,7 +39,7 @@ Shared Loader is the script that loads code shared by multiple pages. It's the `
 
 The shared loader is enabled by default but can be disabled by setting the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option in __ajile__'s `<script>` tag's `src` attribute:
 ```
-	<script type="text/javascript" src="path/to/com.iskitz.ajile.js?mvcshareoff"></script>
+	<script type="text/javascript" src="path/to/ajile/com.iskitz.ajile.js?mvcshareoff"></script>
 ```
 To re-enable the shared loader, remove the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option or replace it with [mvcshare](http://ajile.net/learn/api/Options.htm#mvcshare).
 
@@ -51,7 +51,7 @@ Page loaders are page-specific scripts that're automatically loaded whenever the
 
 Page loaders are enabled by default but can be disabled by setting the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option in __ajile__'s `script` tag's `src` attribute:
 ```
-	<script type="text/javascript" src="path/to/com.iskitz.ajile.js?mvcoff"></script>
+	<script type="text/javascript" src="path/to/ajile/com.iskitz.ajile.js?mvcoff"></script>
 ```
 To re-enable page loaders remove the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option or replace it with [mvc](http://ajile.net/learn/api/Options.htm#mvc).
 
@@ -61,7 +61,7 @@ _**FYI**: **ajile**'s [API Examples page (api/index.htm)](http://ajile.net/play/
 
 Manual script loading loading is done via __ajile__'s [Load()](http://ajile.net/learn/api/Directives.htm#Load) API:
 ```
-	Load ("http://ajile.iskitz.com/examples/scripts/LoadExample.js");
+	Load ("http://ajile.net/play/api/scripts/LoadExample.js");
 ```
 
 In the above example the `LoadExample.js` script is dynamically loaded into the current page. The [Load()](http://ajile.net/learn/api/Directives.htm#Load) API provides a way for a script (inline or external) to programmatically load any JavaScript file or code fragment. It eliminates the need to manually modify pages each time their script list changes. It allows using JavaScript rather than HTML to define exactly which scripts are loaded at runtime.
@@ -83,7 +83,7 @@ The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API enabl
 
 ### Defining
 
-The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API shown in the [Defining a Namespace](Using-ajile#namespacing) section above can be used to create namespaces for storing modules.
+The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API shown in the [Namespacing](Using-ajile#namespacing) section above can be used to create namespaces for storing modules.
 ```
     Namespace ("com.iskitz.ajile.examples");                    // Creates a global namespace.
 
@@ -98,27 +98,28 @@ When working with modules within an Intranet or non-Internet environment, it may
 
 ### Packaging
 
-Once a module is created as shown in the [Defining a Namespace](Using-ajile#namespacing) section, it must be packaged so that it can be included or imported. __ajile__ supports packaging [By File Name](Using-ajile#by-file-name) and [By File Path](Using-ajile#by-file-path).
+Once a module is created as shown in the [Defining](Using-ajile#defining) a module section above, it needs to be packaged in order to be included or imported. __ajile__ supports packaging [By File Name](Using-ajile#by-file-name) and [By File Path](Using-ajile#by-file-path).
 
 #### By File Name
 
-To package the `NamespaceExample` module shown in the [Defining a Namespace](Using-ajile#namespacing) section _by file name_, save the module's source code in a file named: `com.iskitz.ajile.examples.NamespaceExample.js`
+To package the `NamespaceExample` module shown in the [Defining](Using-ajile#defining) a module section above, _by file name_, save the module's source code in a file named: `com.iskitz.ajile.examples.NamespaceExample.js`
 
-Next, place that file in the same directory as the __ajile__ module as follows:
+Next, place that file in the same directory as the __ajile__ module:
 ```
-    < ajile path >/com.iskitz.ajile.examples.NamespaceExample.js
+    path/to/ajile/com.iskitz.ajile.examples.NamespaceExample.js
 ```
-_**FYI:** **ajile** supports naming the file using any valid operating system filename character in place of the dot (.) character except immediately before the file's extension i.e.: `com_iskitz_ajile_examples_NamespaceExample.js`_
+_**FYI:** **ajile** supports replacing all (.) characters in a packaged module's filename with any valid operating system filename character but requires that one (.) remain immediately before the file's extension i.e.: `com-iskitz-ajile-examples-NamespaceExample.js`, `com_iskitz_ajile_examples_NamespaceExample.js`_
 
 #### By File Path
 
-To package the `NamespaceExample` module shown in the [Defining a Namespace](Using-ajile#namespacing) section _by file path_, save the `NamespaceExample` module's source code in a similarly named file within the __ajile__ module's directory as shown here:
+To package the `NamespaceExample` module shown in the [Defining](Using-ajile#defining) a module section above, _by file path_, save the `NamespaceExample` module's source code in a similarly named file within the __ajile__ module's directory:
 ```
-    < ajile path >/com/iskitz/ajile/examples/NamespaceExample.js
+    path/to/ajile/com/iskitz/ajile/examples/NamespaceExample.js
 ```
+
 ### Importing
 
-As effective as namespaces are for interoperability, they can complicate development by requiring the use of long module names. __ajile__ addresses this issue by providing the [Import()](http://ajile.net/learn/api/Directives.htm#Import) API.
+Namespaces are effective for interoperability but can complicate development by requiring the use of long module names. __ajile__'s solution to this challenge is the [Import()](http://ajile.net/learn/api/Directives.htm#Import) API.
 
 #### The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API provides these key benefits:
 
