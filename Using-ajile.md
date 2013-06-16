@@ -43,7 +43,7 @@ _**TIP**: Shared and Page Loaders separate HTML and JavaScript which is an impor
 
 #### Shared Loader
 
-Shared Loader is the script that loads code shared by multiple pages. It's the `index.js` script at __ajile__'s location (i.e. `path/to/ajile/index.js`) that's automatically loaded whenever a page using __ajile__ is launched.
+Shared Loader is the script used to store code shared by multiple pages. It's the `index.js` script at __ajile__'s location (i.e. `path/to/ajile/index.js`) that's automatically loaded whenever a page using __ajile__ is launched.
 
 The shared loader is enabled by default but can be disabled by setting the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option in __ajile__'s `<script>` tag's `src` attribute:
 ```
