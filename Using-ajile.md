@@ -83,7 +83,7 @@ The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API enabl
 
 ### Defining
 
-The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API shown in the [Namespacing](Using-ajile#namespacing) section above can be used to create namespaces for storing modules.
+The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API shown in the [Namespacing](Using-ajile#namespacing) section above creates namespaces that can be used for storing modules.
 ```
     Namespace ("com.iskitz.ajile.examples");                    // Creates a global namespace.
 
