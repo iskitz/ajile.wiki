@@ -1,3 +1,24 @@
+
++ 2013.07.18: [__ajile 2.1.7__](http://prdownloads.sourceforge.net/ajile/ajile.2.1.7.zip?download)
+	+ __Improved:__ `cloak`: Only cloaks `com.ajile.*` DOM script elements when `debug` is disabled.
+	+ __Improved:__ `cloak`: Only cloaks JS objects when `cloak` is off or `debug` is disabled.
+	+ __Improved:__ `debug`: More detailed import and notification logging.
+	+ __Improved:__ `debug`: More legible log output via reformatted single-line entries.
+	+ __Improved:__ `override`: Correctly applies override launch option during initialization.
+	+ __Improved: Support:__ MSIE 4.01: Using synchronous calls since `setTimeout()` doesn't support function references.
+	+ __Improved: Internal:__ `AddImportListener()`: Generic listener protected against spoofing.
+	+ __Improved: Internal:__ `AddImportListener()`: Generic listener no longer creates an unnecessary ImportThread.
+	+ __Improved: Internal:__ `handleImported()`: No longer sends notifications for internal and undefined aliases.
+	+ __Improved: Internal:__ `ImportThread`: Avoids redundant listening by stopping existing threads before starting new ones.
+	+ __Improved: Internal:__ `ImportThread`: Requests CPU time less frequently.
+	+ __Improved: Internal:__ Fixed unintended exposure of `cloakObjectToggler()` to the global scope.
+	+ __Improved: Internal:__ `log()` no longer requires the caller parameter.
+	+ __Improved: Internal:__ Renamed completeImports() to `handleImports()` and moved closer to other handleImport*() functions.
+	+ __Improved: Internal:__ Renamed `notifyImportListeners()` to `notifyAll()`.
+	+ __Improved: Internal:__ Renamed `notifyImportListener()` to `notifyOne()`.
+	+ __Improved: Internal:__ Renamed `notifyImporter()` to `notifyOne()`.
+	+ __Improved: Internal:__ Updated whitespace & other formatting in `AddImportListener()`, `handleImport*()`, and `log*()`.
+
 + 2013.03.11: [__ajile 1.9.9__](http://prdownloads.sourceforge.net/ajile/ajile.1.9.9.zip?download)
 	+ __Improved:__ `Ajile.AddImportListener()`: Fixed bug that caused notifications for modules, namespaces and global properties that were removed without using `Ajile.Unload()`.
 	+ __Improved: Tests:__ `Ajile.RemoveImportListener()`: Fixed bug where modules not removed after their tests completed, were polluting subsequent tests and causing intermittent failures.
