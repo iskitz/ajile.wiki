@@ -18,6 +18,8 @@
 	+ __Improved: Internal:__ Renamed `notifyImporter()` to `notifyOne()`.
 	+ __Improved: Internal:__ Updated whitespace & other formatting in `AddImportListener()`, `handleImport*()`, and `log*()`.
 
+***
+
 + 2013.03.11: [__ajile 1.9.9__](http://prdownloads.sourceforge.net/ajile/ajile.1.9.9.zip?download)
 	+ __Improved:__ `Ajile.AddImportListener()`: Fixed bug that caused notifications for modules, namespaces and global properties that were removed without using `Ajile.Unload()`.
 	+ __Improved: Tests:__ `Ajile.RemoveImportListener()`: Fixed bug where modules not removed after their tests completed, were polluting subsequent tests and causing intermittent failures.
