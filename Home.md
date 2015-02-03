@@ -1,9 +1,10 @@
-### ajile
-__A__synchronous __J__avaScript __I__mporting & __L__oading __E__xtension, enables asynchronous JavaScript importing, loading and module management in browsers, webviews and other DOM-enabled environments.
+### _**ajile**: **A**synchronous **J**avaScript **I**mporting & **L**oading **E**xtension_
+
+Enables asynchronous JavaScript importing, loading and module management in browsers, webviews and other DOM-enabled environments.
  
 + [__About__](https://github.com/iskitz/ajile#readme)
 	+ [Changes](https://github.com/iskitz/ajile/wiki/Release-History)
-	+ [Usage](https://github.com/iskitz/ajile/wiki/Using-Ajile)
+	+ [Using ajile](https://github.com/iskitz/ajile/wiki/Using-Ajile)
 	+ [ajile.net](http://ajile.net/)
 + __Demos__
 	+ [API Examples](http://ajile.net/play/api/)
