@@ -1,4 +1,5 @@
-__ajile__: __A__synchronous __J__avaScript __I__mporting & __L__oading __E__xtension, enables asynchronous JavaScript importing, loading and module management in browsers, webviews and other DOM-enabled environments.
+###_**ajile**: **A**synchronous **J**avaScript **I**mporting & **L**oading **E**xtension_
+Enables asynchronous JavaScript importing, loading and module management in browsers, webviews and other DOM-enabled environments.
 
 *   [Getting Started](Using-ajile#getting-started)
 *   [Loading Scripts](Using-ajile#loading-scripts)
@@ -18,7 +19,7 @@ __ajile__: __A__synchronous __J__avaScript __I__mporting & __L__oading __E__xten
 ## Getting Started
 
 Getting started with __ajile__ is simple, just add this `<script>` tag to any HTML page and set its `src` attribute to __ajile__'s actual location:
-```
+```html
 	<script type="text/javascript" src="path/to/ajile/com.iskitz.ajile.js"></script>
 ```
 Once that's done, __ajile__'s ready for use!
@@ -30,7 +31,7 @@ __ajile__ provides both [Manual](Using-ajile#manual-script-loading) and [Automat
 ### Manual Script Loading
 
 Manual script loading is done via __ajile__'s [Load()](http://ajile.net/learn/api/Directives.htm#Load) API:
-```
+```javascript
 	Load ("http://ajile.net/play/api/scripts/LoadExample.js");
 ```
 In the example above, the `LoadExample.js` script is dynamically loaded into the current page. The [Load()](http://ajile.net/learn/api/Directives.htm#Load) API allows any inline or external script to programmatically load any other inline or external script. It eliminates the need to manually modify pages each time their script list changes. It allows using JavaScript rather than HTML to define exactly which scripts are loaded at runtime.
@@ -46,7 +47,7 @@ _**TIP**: Shared and Page Loaders separate HTML and JavaScript which is an impor
 Shared Loader is the script used to store code shared by multiple pages. It's the `index.js` script at __ajile__'s location (i.e. `path/to/ajile/index.js`) that's automatically loaded whenever a page using __ajile__ is launched.
 
 The shared loader is enabled by default but can be disabled by setting the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option in __ajile__'s `<script>` tag's `src` attribute:
-```
+```html
 	<script type="text/javascript" src="path/to/ajile/com.iskitz.ajile.js?mvcshareoff"></script>
 ```
 To re-enable the shared loader, remove the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option or replace it with [mvcshare](http://ajile.net/learn/api/Options.htm#mvcshare).
@@ -58,7 +59,7 @@ _**TIP**: The shared loader is useful for loading code that's shared by multiple
 A Page loader is a page-specific script that's automatically loaded whenever its page is launched. It uses the same name and location as its page (i.e. `/my/Page.js` for `/my/Page.htm`) and is the starting point for all of its page's scripts.
 
 Page loaders are enabled by default but can be disabled by setting the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option in __ajile__'s `script` tag's `src` attribute:
-```
+```html
 	<script type="text/javascript" src="path/to/ajile/com.iskitz.ajile.js?mvcoff"></script>
 ```
 To re-enable page loaders remove the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option or replace it with [mvc](http://ajile.net/learn/api/Options.htm#mvc).
@@ -73,7 +74,7 @@ __ajile__ provides APIs for defining [namespaces](Using-ajile#namespacing), [mod
 ### Namespacing
 
 The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API enables defining namespaces.
-```
+```javascript
     Namespace ("com.iskitz.ajile.examples");    // Creates the following globally accessible
     com;                                        // com namespace,
     com.iskitz;                                 // com.iskitz namespace,
@@ -84,7 +85,7 @@ The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API enabl
 ### Defining
 
 The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API shown in the [Namespacing](Using-ajile#namespacing) section above creates namespaces that can be used for storing modules.
-```
+```javascript
     Namespace ("com.iskitz.ajile.examples");                    // Creates a global namespace.
 
     com.iskitz.ajile.examples.NamespaceExample = function()     // Adds a module to that namespace.
@@ -128,7 +129,7 @@ Namespaces are effective for interoperability but can complicate development by 
 + Simple programmatic loading of external JavaScript modules.
 
 #### Example
-```
+```javascript
     Import ("com.iskitz.ajile.examples.Complex");
 
     function testImport()
@@ -140,7 +141,7 @@ Namespaces are effective for interoperability but can complicate development by 
 The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API in the code above indicates that there is a dependency that must be imported. The externally defined `com.iskitz.ajile.examples.Complex.js` JavaScript module is automatically imported and made accessible via its short name, `Complex`. The imported `Complex` module is then used by the `testImport` function.
 
 #### The Complex Module
-```
+```javascript
     Namespace ("com.iskitz.ajile.examples");
     Import    ("com.iskitz.ajile.examples.Simple");
 
@@ -166,7 +167,7 @@ The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API in the code
 The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API used in the code above automatically imports the externally defined `com.iskitz.ajile.examples.Simple.js` JavaScript module then makes it available via its short name `Simple.`
 
 #### The Simple Module
-```
+```javascript
     Namespace ("com.iskitz.ajile.examples");
 
     com.iskitz.ajile.examples.Simple = function()
@@ -187,7 +188,7 @@ The [ImportAs()](http://ajile.net/learn/api/Directives.htm#ImportAs) API provide
 + Ability to handle naming conflicts by assigning aliases to similarly named modules.
 
 #### Example: Handling module name conflicts:
-```
+```javascript
     Import   ("com.iskitz.ajile.examples.Complex");
     ImportAs ("AComplex", "com.iskitz.ajile.examples.ambiguity.Complex");
 
@@ -207,7 +208,7 @@ In the code above, two modules with the identical short name `Complex` are impor
 By assigning the `AComplex` alias to the imported  `com.iskitz.ajile.examples.ambiguity.Complex` module, the `testAmbiguity()` function is able to reference both modules without encountering naming conflicts.
 
 #### The AComplex Module
-```
+```javascript
     Namespace ("com.iskitz.ajile.examples.ambiguous");
     Import    ("com.iskitz.ajile.examples.Simple");
 
