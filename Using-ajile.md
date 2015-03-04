@@ -5,7 +5,7 @@ Enables asynchronous JavaScript importing, loading and module management in brow
 
 Getting started with __ajile__ is simple, just add this `<script>` tag to any HTML page and set its `src` attribute to __ajile__'s actual location:
 ```html
-	<script type="text/javascript" src="path/to/ajile/com.iskitz.ajile.js"></script>
+	<script src="path/to/ajile/com.iskitz.ajile.js" type="text/javascript"></script>
 ```
 Once that's done, __ajile__'s ready for use!
 
@@ -33,7 +33,7 @@ Shared Loader is the script used to store code shared by multiple pages. It's th
 
 The shared loader is enabled by default but can be disabled by setting the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option in __ajile__'s `<script>` tag's `src` attribute:
 ```html
-	<script type="text/javascript" src="path/to/ajile/com.iskitz.ajile.js?mvcshareoff"></script>
+	<script src="path/to/ajile/com.iskitz.ajile.js?mvcshareoff" type="text/javascript"></script>
 ```
 To re-enable the shared loader, remove the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option or replace it with [mvcshare](http://ajile.net/learn/api/Options.htm#mvcshare).
 
@@ -45,7 +45,7 @@ A Page loader is a page-specific script that's automatically loaded whenever its
 
 Page loaders are enabled by default but can be disabled by setting the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option in __ajile__'s `script` tag's `src` attribute:
 ```html
-	<script type="text/javascript" src="path/to/ajile/com.iskitz.ajile.js?mvcoff"></script>
+	<script src="path/to/ajile/com.iskitz.ajile.js?mvcoff" type="text/javascript"></script>
 ```
 To re-enable page loaders remove the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option or replace it with [mvc](http://ajile.net/learn/api/Options.htm#mvc).
 
