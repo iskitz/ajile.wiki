@@ -1,21 +1,6 @@
 ###_**ajile**: **A**synchronous **J**avaScript **I**mporting & **L**oading **E**xtension_
 Enables asynchronous JavaScript importing, loading and module management in browsers, webviews and other DOM-enabled environments.
 
-*   [Getting Started](Using-ajile#getting-started)
-*   [Loading Scripts](Using-ajile#loading-scripts)
-    *   [Manually](Using-ajile#manual-script-loading)
-    *   [Automatically](Using-ajile#automatic-script-loading)
-        *   [Shared Loader](Using-ajile#shared-loader)
-        *   [Page Loader](Using-ajile#page-loader)
-*   [Modules](Using-ajile#modules)
-    *   [Namespacing](Using-ajile#namespacing)
-    *   [Defining](Using-ajile#defining)
-    *   [Packaging](Using-ajile#packaging)
-        *   [By File Name](Using-ajile#by-file-name)
-        *   [By File Path](Using-ajile#by-file-path)
-    *   [Importing](Using-ajile#importing)
-    *   [Importing with Aliases](Using-ajile#importing-with-aliases)
-
 ## Getting Started
 
 Getting started with __ajile__ is simple, just add this `<script>` tag to any HTML page and set its `src` attribute to __ajile__'s actual location:
