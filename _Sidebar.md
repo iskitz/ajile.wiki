@@ -12,3 +12,5 @@
         *   [By File Path](Using-ajile#by-file-path)
     *   [Importing](Using-ajile#importing)
     *   [Importing with Aliases](Using-ajile#importing-with-aliases)
+*   [Demos](Home)
+*   [Tests](http://ajile.net/tests)
