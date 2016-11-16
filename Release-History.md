@@ -327,12 +327,12 @@
 
 ***
 + 2006.01.22: [__ajile 0.4__](http://prdownloads.sourceforge.net/ajile/Ajile.0.4.zip?download)
-	+ __New:__ `ImportAs` directive:
+	+ __New: API:__ `ImportAs` directive:
 		+ `ImportAs ("MyAlias", "com.yoursite.SpecialType");`
 		+ Increases the developer's ability to control imported types or objects and is an excellent means for handling type ambiguities.
+	+ __New: API:__ Renamed `Package` directive to `Namespace`.
+	+ __New: API:__ Renamed `PackageException` to `NamespaceException`.
 	+ __New:__ Ambiguity example showcasing `ImportAs`.
-	+ __Improved:__ Renamed `Package` directive to `Namespace`.
-	+ __Improved:__ Renamed `PackageException` to `NamespaceException`.
 	+ __Improved:__ Backwards compatibility for `Package` and `PackageException`.
 	+ __Improved:__ Better auto-detection of script path and packaging style.
 	+ __Improved:__ Better resource cleanup when unloaded.
@@ -379,23 +379,34 @@
 
 ***
 + 2004.05.05: [__JSPackaging 2.1__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.1.zip?download)
-	+ ...
+	+ __New: API:__ `com.iskitz.js.packaging` is __JSPackaging__'s new namespace.
+	+ __New: API:__ `JSBasePath()` is now `JSPackaging.SetBasePath()`.
+	+ __New: API:__ [`JSPackaging.CompleteImports()`](https://github.com/iskitz/ajile/blob/master/use/com.iskitz.js.packaging.js#L110) is now public; moved from within  `JSImport()`.
+	+ __New: API:__ `__JSBasePath` has been removed.
+	+ __New: API:__ `__JSPacked` has been removed.
+	+ __New:__ Encapsulated all of __JSPackaging__ within its [object-based namespace](https://github.com/iskitz/ajile/blob/master/use/com.iskitz.js.packaging.js#L62) [singleton](https://en.wikipedia.org/wiki/Singleton_pattern).
+	+ __Improved:__ Encapsulated API publishing [within an internal method](https://github.com/iskitz/ajile/blob/master/use/com.iskitz.js.packaging.js#L134).
+	+ __Improved:__ Added argument API documentation for `JSImport()`, `JSLoad()`, and `JSPackage()`.
+	+ __Improved:__ Renamed many internal variables to improve code legibility and comprehension.
 
 ***
 + 2004.02.08: [__JSPackaging 2.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.0.zip?download)
-	+ New functionality, improved ease of use, and many other improvements.
+	+ __New: API:__ `com.iskitz.jspackaging` is __JSPackaging__'s new namespace.
+	+ __New: API:__ `com.iskitz.jspackaging.jsBasePath` preserves __JSPackaging's__ load-time location.
 	+ __New: API:__ `JSBasePath()`: Sets the default location from which to load external scripts.
+	+ __New: API:__ `__JSBasePath`: Saves the default location from which to load external scripts.
 	+ __New: API:__ `JSPacked()`: Specifies use of filename-packed vs. directory-expanded (default) packaging.
+	+ __New: API:__ `__JSPacked`: Remembers use of filename-packed vs. directory-expanded (default) packaging.
 	+ __New: API:__ `JSImport()`: Added `packed` argument to support filename-packaging.
-	+ __Improved:__ `JSImport()`: No longer uses `eval()` to created namespaced modules..
+	+ __Improved:__ `JSImport()`: No longer uses `eval()` to create namespaced modules.
 	+ __Improved:__ Suppresses error popup windows for less disruptive user experience.
 	+ ...
 
 ***
 + 2003.11.19: [__JSPackaging 1.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
-	+ [Michael Lee (iskitz)](https://github.com/iskitz) created [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) to eliminate the global scope name conflicts that easily occur when using multiple JavaScript files or snippets within a single HTML document. JSPackaging provides an API for:
-		+ Defining namespaces for encapsulating data and functionality.
-		+ Defining script dependencies.
-		+ Simplified external script loading via:
+	+ [Michael Lee (iskitz)](https://github.com/iskitz) created [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) to bring simple programatic script loading to JavaScript and to eliminate global scope name conflicts that can quickly, quietly, and easily happen when including multiple script files or snippets within a single HTML document. __JSPackaging__ provides an API for:
+		+ Defining namespaces to encapsulate data and functionality,
+		+ Defining script dependencies, and
+		+ Simplifying external script loading via:
 			+ HTML DOM Insertion of local JavaScript files.
-			+ HTML DOM Insertion of remote JavaScript files without same-origin restrictions.
+			+ HTML DOM Insertion of remote JavaScript files without [Same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy) restrictions.
