@@ -404,7 +404,7 @@
 
 ***
 + 2003.11.19: [__JSPackaging 1.0__](http://prdownloads.sourceforge.net/ajile/JSPackaging.1.0.zip?download)
-	+ [Michael Lee (iskitz)](https://github.com/iskitz) created [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) to bring simple programatic script loading to JavaScript and to eliminate global scope name conflicts that can quickly, quietly, and easily happen when including multiple script files or snippets within a single HTML document. __JSPackaging__ provides an API for:
+	+ [Michael Lee (iskitz)](https://github.com/iskitz) created [__JSPackaging__](http://sourceforge.net/projects/jspackaging/) to bring simple programatic script loading to JavaScript and to eliminate global scope name conflicts that can quickly, quietly, and easily happen when including multiple script files or snippets within a single HTML document. __JSPackaging__ achieves this by providing an API for:
 		+ Defining namespaces to encapsulate data and functionality,
 		+ Defining script dependencies, and
 		+ Simplifying external script loading via:
