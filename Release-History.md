@@ -381,11 +381,11 @@
 + 2004.05.05: [__JSPackaging 2.1__](http://prdownloads.sourceforge.net/ajile/JSPackaging.2.1.zip?download)
 	+ __New: API:__ `com.iskitz.js.packaging` is __JSPackaging__'s new namespace.
 	+ __New: API:__ `JSBasePath()` is now `JSPackaging.SetBasePath()`.
-	+ __New: API:__ [`JSPackaging.CompleteImports()`](https://github.com/iskitz/ajile/blob/master/use/com.iskitz.js.packaging.js#L110) is now public; moved from within  `JSImport()`.
+	+ __New: API:__ [`JSPackaging.CompleteImports()`](https://github.com/iskitz/ajile/blob/public/use/com.iskitz.js.packaging.js#L110) is now public; moved from within  `JSImport()`.
 	+ __New: API:__ `__JSBasePath` has been removed.
 	+ __New: API:__ `__JSPacked` has been removed.
-	+ __New:__ Encapsulated all of __JSPackaging__ within its [object-based namespace](https://github.com/iskitz/ajile/blob/master/use/com.iskitz.js.packaging.js#L62) [singleton](https://en.wikipedia.org/wiki/Singleton_pattern).
-	+ __Improved:__ Encapsulated API publishing [within an internal method](https://github.com/iskitz/ajile/blob/master/use/com.iskitz.js.packaging.js#L134).
+	+ __New:__ Encapsulated all of __JSPackaging__ within its [object-based namespace](https://github.com/iskitz/ajile/blob/public/use/com.iskitz.js.packaging.js#L62) [singleton](https://en.wikipedia.org/wiki/Singleton_pattern).
+	+ __Improved:__ Encapsulated API publishing [within an internal method](https://github.com/iskitz/ajile/blob/public/use/com.iskitz.js.packaging.js#L134).
 	+ __Improved:__ Added argument API documentation for `JSImport()`, `JSLoad()`, and `JSPackage()`.
 	+ __Improved:__ Renamed many internal variables to improve code legibility and comprehension.
 
