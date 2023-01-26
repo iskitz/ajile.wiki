@@ -1,4 +1,4 @@
-###_**ajile**: **A**synchronous **J**avaScript **I**mporting & **L**oading **E**xtension_
+# [♻️ ajile: **a**synchronous **j**avascript **i**mporting & **l**oading **e**xtension](//ajile.net/)
 Enables asynchronous JavaScript importing, loading and module management in browsers, webviews and other DOM-enabled environments.
 
 ## Getting Started
@@ -15,27 +15,27 @@ __ajile__ provides both [Manual](Using-ajile#manual-script-loading) and [Automat
 
 ### Manual Script Loading
 
-Manual script loading is done via __ajile__'s [Load()](http://ajile.net/learn/api/Directives.htm#Load) API:
+Manual script loading is done via __ajile__'s [Load()](//ajile.net/learn/api/Directives.htm#Load) API:
 ```javascript
-	Load ("http://ajile.net/play/api/scripts/LoadExample.js");
+	Load ("https://ajile.net/play/api/scripts/LoadExample.js");
 ```
-In the example above, the `LoadExample.js` script is dynamically loaded into the current page. The [Load()](http://ajile.net/learn/api/Directives.htm#Load) API allows any inline or external script to programmatically load any other inline or external script. It eliminates the need to manually modify pages each time their script list changes. It allows using JavaScript rather than HTML to define exactly which scripts are loaded at runtime.
+In the example above, the `LoadExample.js` script is dynamically loaded into the current page. The [Load()](//ajile.net/learn/api/Directives.htm#Load) API allows any inline or external script to programmatically load any other inline or external script. It eliminates the need to manually modify pages each time their script list changes. It allows using JavaScript rather than HTML to define exactly which scripts are loaded at runtime.
 
 ### Automatic Script Loading
 
 Automatic script loading uses [Shared](Using-ajile#shared-loader) and [Page](Using-ajile#page-loader) Loader scripts and is enabled by default to get you up and running quickly.
 
-_**TIP**: Shared and Page Loaders separate HTML and JavaScript which is an important first step towards  developing with the [Model-View-Controller (MVC)](http://www.wikipedia.org/wiki/Model-view-controller) software architecture pattern._
+_**TIP**: Shared and Page Loaders separate HTML and JavaScript which is an important first step towards  developing with the [Model-View-Controller (MVC)](//www.wikipedia.org/wiki/Model-view-controller) software architecture pattern._
 
 #### Shared Loader
 
 Shared Loader is the script used to store code shared by multiple pages. It's the `index.js` script at __ajile__'s location (i.e. `path/to/ajile/index.js`) that's automatically loaded whenever a page using __ajile__ is launched.
 
-The shared loader is enabled by default but can be disabled by setting the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option in __ajile__'s `<script>` tag's `src` attribute:
+The shared loader is enabled by default but can be disabled by setting the [mvcshareoff](//ajile.net/learn/api/Options.htm#mvcshare) launch option in __ajile__'s `<script>` tag's `src` attribute:
 ```html
 	<script src="path/to/ajile/com.iskitz.ajile.js?mvcshareoff" type="text/javascript"></script>
 ```
-To re-enable the shared loader, remove the [mvcshareoff](http://ajile.net/learn/api/Options.htm#mvcshare) launch option or replace it with [mvcshare](http://ajile.net/learn/api/Options.htm#mvcshare).
+To re-enable the shared loader, remove the [mvcshareoff](//ajile.net/learn/api/Options.htm#mvcshare) launch option or replace it with [mvcshare](//ajile.net/learn/api/Options.htm#mvcshare).
 
 _**TIP**: The shared loader is useful for loading code that's shared by multiple pages. Social widgets, analytics, and GUI libraries are examples of such shared code. When used, the shared loader is the only script that needs to be updated when the list of scripts being used by multiple pages changes. It removes the need to directly modify each affected page._
 
@@ -43,22 +43,22 @@ _**TIP**: The shared loader is useful for loading code that's shared by multiple
 
 A Page loader is a page-specific script that's automatically loaded whenever its page is launched. It uses the same name and location as its page (i.e. `/my/Page.js` for `/my/Page.htm`) and is the starting point for all of its page's scripts.
 
-Page loaders are enabled by default but can be disabled by setting the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option in __ajile__'s `script` tag's `src` attribute:
+Page loaders are enabled by default but can be disabled by setting the [mvcoff](//ajile.net/learn/api/Options.htm#mvc) launch option in __ajile__'s `script` tag's `src` attribute:
 ```html
 	<script src="path/to/ajile/com.iskitz.ajile.js?mvcoff" type="text/javascript"></script>
 ```
-To re-enable page loaders remove the [mvcoff](http://ajile.net/learn/api/Options.htm#mvc) launch option or replace it with [mvc](http://ajile.net/learn/api/Options.htm#mvc).
+To re-enable page loaders remove the [mvcoff](//ajile.net/learn/api/Options.htm#mvc) launch option or replace it with [mvc](//ajile.net/learn/api/Options.htm#mvc).
 
-_**FYI**: **ajile**'s [API Examples page (api/index.htm)](http://ajile.net/play/api/index.htm) uses its own [page loader (api/index.js)](http://ajile.net/play/api/index.js) for automatic script loading._
+_**FYI**: **ajile**'s [API Examples page (api/index.htm)](//ajile.net/play/api/index.htm) uses its own [page loader (api/index.js)](//ajile.net/play/api/index.js) for automatic script loading._
 
 
-<h2 id="modules">Modules</h3>
+## Modules
 
 __ajile__ provides APIs for defining [namespaces](Using-ajile#namespacing), [modules](Using-ajile#module) and their dependencies.
 
 ### Namespacing
 
-The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API enables defining namespaces.
+The [Namespace()](//ajile.net/learn/api/Directives.htm#Namespace) API enables defining namespaces.
 ```javascript
     Namespace ("com.iskitz.ajile.examples");    // Creates the following globally accessible
     com;                                        // com namespace,
@@ -69,7 +69,7 @@ The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API enabl
 
 ### Defining
 
-The [Namespace()](http://ajile.net/learn/api/Directives.htm#Namespace) API shown in the [Namespacing](Using-ajile#namespacing) section above creates namespaces that can be used for storing modules.
+The [Namespace()](//ajile.net/learn/api/Directives.htm#Namespace) API shown in the [Namespacing](Using-ajile#namespacing) section above creates namespaces that can be used for storing modules.
 ```javascript
     Namespace ("com.iskitz.ajile.examples");                    // Creates a global namespace.
 
@@ -105,9 +105,9 @@ To package the `NamespaceExample` module shown in the [Defining](Using-ajile#def
 
 ### Importing
 
-Namespaces are effective for interoperability but can complicate development by requiring the use of long module names. __ajile__'s solution to this challenge is the [Import()](http://ajile.net/learn/api/Directives.htm#Import) API.
+Namespaces are effective for interoperability but can complicate development by requiring the use of long module names. __ajile__'s solution to this challenge is the [Import()](//ajile.net/learn/api/Directives.htm#Import) API.
 
-#### The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API provides these key benefits:
+#### The [Import()](//ajile.net/learn/api/Directives.htm#Import) API provides these key benefits:
 
 + Simple names to reference uniquely named JavaScript modules.
 + Simple definition of JavaScript module dependencies.
@@ -123,7 +123,7 @@ Namespaces are effective for interoperability but can complicate development by 
         complex.sayHello();
     }
 ```
-The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API in the code above indicates that there is a dependency that must be imported. The externally defined `com.iskitz.ajile.examples.Complex.js` JavaScript module is automatically imported and made accessible via its short name, `Complex`. The imported `Complex` module is then used by the `testImport` function.
+The [Import()](//ajile.net/learn/api/Directives.htm#Import) API in the code above indicates that there is a dependency that must be imported. The externally defined `com.iskitz.ajile.examples.Complex.js` JavaScript module is automatically imported and made accessible via its short name, `Complex`. The imported `Complex` module is then used by the `testImport` function.
 
 #### The Complex Module
 ```javascript
@@ -149,7 +149,7 @@ The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API in the code
         };
     };
 ```
-The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API used in the code above automatically imports the externally defined `com.iskitz.ajile.examples.Simple.js` JavaScript module then makes it available via its short name `Simple.`
+The [Import()](//ajile.net/learn/api/Directives.htm#Import) API used in the code above automatically imports the externally defined `com.iskitz.ajile.examples.Simple.js` JavaScript module then makes it available via its short name `Simple.`
 
 #### The Simple Module
 ```javascript
@@ -165,9 +165,9 @@ The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API used in the
 ```
 ### Importing with Aliases
 
-When importing multiple modules it is possible to encounter naming conflicts. __ajile__ provides the [ImportAs()](http://ajile.net/learn/api/Directives.htm#ImportAs) API as a solution to this problem.
+When importing multiple modules it is possible to encounter naming conflicts. __ajile__ provides the [ImportAs()](//ajile.net/learn/api/Directives.htm#ImportAs) API as a solution to this problem.
 
-The [ImportAs()](http://ajile.net/learn/api/Directives.htm#ImportAs) API provides two benefits in addition to those provided by the [Import()](http://ajile.net/learn/api/Directives.htm#Import) API:
+The [ImportAs()](//ajile.net/learn/api/Directives.htm#ImportAs) API provides two benefits in addition to those provided by the [Import()](//ajile.net/learn/api/Directives.htm#Import) API:
 
 + Flexibility to import a module using any un-used short name.
 + Ability to handle naming conflicts by assigning aliases to similarly named modules.
@@ -188,7 +188,7 @@ The [ImportAs()](http://ajile.net/learn/api/Directives.htm#ImportAs) API provide
         return false;
     }
 ```
-In the code above, two modules with the identical short name `Complex` are imported. The [Import()](http://ajile.net/learn/api/Directives.htm#Import) API automatically imports the externally defined `com.iskitz.ajile.examples.Complex.js` JavaScript module as is. The [ImportAs()](http://ajile.net/learn/api/Directives.htm#ImportAs) API also automatically imports the externally defined `com.iskitz.ajile.examples.ambiguity.Complex.js` JavaScript module but performs the extra step of assigning it the `AComplex` alias.
+In the code above, two modules with the identical short name `Complex` are imported. The [Import()](//ajile.net/learn/api/Directives.htm#Import) API automatically imports the externally defined `com.iskitz.ajile.examples.Complex.js` JavaScript module as is. The [ImportAs()](//ajile.net/learn/api/Directives.htm#ImportAs) API also automatically imports the externally defined `com.iskitz.ajile.examples.ambiguity.Complex.js` JavaScript module but performs the extra step of assigning it the `AComplex` alias.
 
 By assigning the `AComplex` alias to the imported  `com.iskitz.ajile.examples.ambiguity.Complex` module, the `testAmbiguity()` function is able to reference both modules without encountering naming conflicts.
 
