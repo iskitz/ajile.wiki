@@ -20,7 +20,7 @@ Once that's done, **ajile**'s ready for use!
 
 ### Manual Script Loading
 
-Manual script loading is done via **ajile**'s [Load()](../../tree/public/learn/api/Directives.htm#Load) API:
+Manual script loading is done via **ajile**'s [Load()](//first.ajile.net/learn/api/Directives.htm#Load) API:
 
 ```javascript
 Load ("//ajile.net/play/api/scripts/LoadExample.js");
